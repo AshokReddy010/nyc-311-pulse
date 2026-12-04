@@ -45,8 +45,8 @@ day,complaint_type,borough,n
 2026-12-01,Blocked Driveway,MANHATTAN,12
 2026-12-01,Blocked Driveway,QUEENS,226
 2026-12-01,Blocked Driveway,STATEN ISLAND,26
-2026-12-01,Boilers,BRONX,1
-2026-12-01,Boilers,BROOKLYN,7
+2026-12-01,Boilers,BRONX,3
+2026-12-01,Boilers,BROOKLYN,8
 2026-12-01,Boilers,MANHATTAN,6
 2026-12-01,Boilers,QUEENS,4
 2026-12-01,Boilers,STATEN ISLAND,1
@@ -55,10 +55,10 @@ day,complaint_type,borough,n
 2026-12-01,Broken Parking Meter,BROOKLYN,2
 2026-12-01,Broken Parking Meter,MANHATTAN,6
 2026-12-01,Broken Parking Meter,QUEENS,2
-2026-12-01,Building/Use,BRONX,4
+2026-12-01,Building/Use,BRONX,8
 2026-12-01,Building/Use,BROOKLYN,16
 2026-12-01,Building/Use,MANHATTAN,8
-2026-12-01,Building/Use,QUEENS,22
+2026-12-01,Building/Use,QUEENS,25
 2026-12-01,Building/Use,STATEN ISLAND,9
 2026-12-01,Bus Stop Shelter Complaint,MANHATTAN,1
 2026-12-01,Bus Stop Shelter Complaint,QUEENS,1
@@ -103,10 +103,12 @@ day,complaint_type,borough,n
 2026-12-01,Dead/Dying Tree,QUEENS,8
 2026-12-01,Dead/Dying Tree,STATEN ISLAND,2
 2026-12-01,Dead/Dying Tree,UNSPECIFIED,1
-2026-12-01,Derelict Vehicles,BRONX,3
-2026-12-01,Derelict Vehicles,BROOKLYN,16
-2026-12-01,Derelict Vehicles,MANHATTAN,1
-2026-12-01,Derelict Vehicles,QUEENS,6
+2026-12-01,Derelict Vehicles,BRONX,15
+2026-12-01,Derelict Vehicles,BROOKLYN,33
+2026-12-01,Derelict Vehicles,MANHATTAN,5
+2026-12-01,Derelict Vehicles,QUEENS,21
+2026-12-01,Derelict Vehicles,STATEN ISLAND,1
+2026-12-01,Derelict Vehicles,UNSPECIFIED,1
 2026-12-01,Dirty Condition,BRONX,38
 2026-12-01,Dirty Condition,BROOKLYN,50
 2026-12-01,Dirty Condition,MANHATTAN,30
@@ -138,12 +140,12 @@ day,complaint_type,borough,n
 2026-12-01,Electrical,BROOKLYN,1
 2026-12-01,Electrical,MANHATTAN,1
 2026-12-01,Electrical,QUEENS,1
-2026-12-01,Elevator,BRONX,38
-2026-12-01,Elevator,BROOKLYN,17
-2026-12-01,Elevator,MANHATTAN,16
+2026-12-01,Elevator,BRONX,42
+2026-12-01,Elevator,BROOKLYN,19
+2026-12-01,Elevator,MANHATTAN,17
 2026-12-01,Elevator,QUEENS,15
 2026-12-01,Emergency Response Team (ERT),BROOKLYN,4
-2026-12-01,Emergency Response Team (ERT),MANHATTAN,3
+2026-12-01,Emergency Response Team (ERT),MANHATTAN,4
 2026-12-01,Encampment,BRONX,7
 2026-12-01,Encampment,BROOKLYN,29
 2026-12-01,Encampment,MANHATTAN,114
@@ -179,9 +181,9 @@ day,complaint_type,borough,n
 2026-12-01,General,QUEENS,31
 2026-12-01,General,STATEN ISLAND,3
 2026-12-01,General Construction/Plumbing,BRONX,20
-2026-12-01,General Construction/Plumbing,BROOKLYN,40
-2026-12-01,General Construction/Plumbing,MANHATTAN,23
-2026-12-01,General Construction/Plumbing,QUEENS,37
+2026-12-01,General Construction/Plumbing,BROOKLYN,46
+2026-12-01,General Construction/Plumbing,MANHATTAN,25
+2026-12-01,General Construction/Plumbing,QUEENS,39
 2026-12-01,General Construction/Plumbing,STATEN ISLAND,10
 2026-12-01,Graffiti,BRONX,6
 2026-12-01,Graffiti,BROOKLYN,8
@@ -386,14 +388,14 @@ day,complaint_type,borough,n
 2026-12-01,Smoking or Vaping,QUEENS,2
 2026-12-01,Snow or Ice,BROOKLYN,1
 2026-12-01,Special Projects Inspection Team (SPIT),BRONX,4
-2026-12-01,Special Projects Inspection Team (SPIT),BROOKLYN,3
+2026-12-01,Special Projects Inspection Team (SPIT),BROOKLYN,5
 2026-12-01,Special Projects Inspection Team (SPIT),MANHATTAN,3
-2026-12-01,Special Projects Inspection Team (SPIT),QUEENS,1
+2026-12-01,Special Projects Inspection Team (SPIT),QUEENS,3
 2026-12-01,Street Condition,BRONX,36
-2026-12-01,Street Condition,BROOKLYN,36
-2026-12-01,Street Condition,MANHATTAN,30
-2026-12-01,Street Condition,QUEENS,59
-2026-12-01,Street Condition,STATEN ISLAND,10
+2026-12-01,Street Condition,BROOKLYN,71
+2026-12-01,Street Condition,MANHATTAN,32
+2026-12-01,Street Condition,QUEENS,105
+2026-12-01,Street Condition,STATEN ISLAND,13
 2026-12-01,Street Condition,UNSPECIFIED,1
 2026-12-01,Street Light Condition,BRONX,50
 2026-12-01,Street Light Condition,BROOKLYN,56
@@ -480,100 +482,591 @@ day,complaint_type,borough,n
 2026-12-01,Wood Pile Remaining,BRONX,2
 2026-12-01,Wood Pile Remaining,BROOKLYN,1
 2026-12-01,Wood Pile Remaining,MANHATTAN,1
-2026-12-02,Abandoned Vehicle,BRONX,3
-2026-12-02,Abandoned Vehicle,BROOKLYN,2
-2026-12-02,Abandoned Vehicle,QUEENS,1
-2026-12-02,Air Quality,QUEENS,1
-2026-12-02,Animal-Abuse,BRONX,1
-2026-12-02,Appliance,BRONX,3
-2026-12-02,Appliance,QUEENS,1
-2026-12-02,Blocked Driveway,BRONX,4
-2026-12-02,Blocked Driveway,BROOKLYN,9
-2026-12-02,Blocked Driveway,QUEENS,10
-2026-12-02,Curb Condition,BROOKLYN,1
-2026-12-02,Dead/Dying Tree,BRONX,1
-2026-12-02,Dirty Condition,MANHATTAN,1
-2026-12-02,Dirty Condition,QUEENS,2
-2026-12-02,Door/Window,MANHATTAN,1
-2026-12-02,Door/Window,QUEENS,1
-2026-12-02,Drinking,BROOKLYN,1
-2026-12-02,Drug Activity,MANHATTAN,1
-2026-12-02,Electric,BRONX,1
-2026-12-02,Electric,MANHATTAN,1
-2026-12-02,Encampment,MANHATTAN,1
-2026-12-02,Flooring/Stairs,BRONX,1
-2026-12-02,Flooring/Stairs,QUEENS,1
-2026-12-02,Food Establishment,MANHATTAN,1
-2026-12-02,General,BRONX,2
-2026-12-02,General,QUEENS,1
-2026-12-02,Graffiti,BROOKLYN,1
-2026-12-02,Heat/Hot Water,BRONX,31
-2026-12-02,Heat/Hot Water,BROOKLYN,21
-2026-12-02,Heat/Hot Water,MANHATTAN,25
-2026-12-02,Heat/Hot Water,QUEENS,12
+2026-12-02,Abandoned Bike,BROOKLYN,3
+2026-12-02,Abandoned Bike,MANHATTAN,1
+2026-12-02,Abandoned Bike,QUEENS,3
+2026-12-02,Abandoned Bike,STATEN ISLAND,1
+2026-12-02,Abandoned Vehicle,BRONX,31
+2026-12-02,Abandoned Vehicle,BROOKLYN,91
+2026-12-02,Abandoned Vehicle,MANHATTAN,11
+2026-12-02,Abandoned Vehicle,QUEENS,105
+2026-12-02,Abandoned Vehicle,STATEN ISLAND,16
+2026-12-02,Air Quality,BRONX,1
+2026-12-02,Air Quality,BROOKLYN,8
+2026-12-02,Air Quality,MANHATTAN,15
+2026-12-02,Air Quality,QUEENS,8
+2026-12-02,Air Quality,STATEN ISLAND,2
+2026-12-02,Animal in a Park,BROOKLYN,9
+2026-12-02,Animal in a Park,MANHATTAN,3
+2026-12-02,Animal in a Park,QUEENS,4
+2026-12-02,Animal in a Park,STATEN ISLAND,1
+2026-12-02,Animal-Abuse,BRONX,5
+2026-12-02,Animal-Abuse,BROOKLYN,15
+2026-12-02,Animal-Abuse,MANHATTAN,13
+2026-12-02,Animal-Abuse,QUEENS,6
+2026-12-02,Animal-Abuse,STATEN ISLAND,1
+2026-12-02,Appliance,BRONX,39
+2026-12-02,Appliance,BROOKLYN,30
+2026-12-02,Appliance,MANHATTAN,21
+2026-12-02,Appliance,QUEENS,18
+2026-12-02,Appliance,STATEN ISLAND,1
+2026-12-02,Asbestos,MANHATTAN,1
+2026-12-02,BEST/Site Safety,BROOKLYN,5
+2026-12-02,BEST/Site Safety,MANHATTAN,1
+2026-12-02,Bench,MANHATTAN,1
+2026-12-02,Bike Rack,BRONX,1
+2026-12-02,Bike Rack,BROOKLYN,1
+2026-12-02,Bike Rack,STATEN ISLAND,1
+2026-12-02,Bike/Roller/Skate,MANHATTAN,1
+2026-12-02,Bike/Roller/Skate,QUEENS,1
+2026-12-02,Bike/Roller/Skate,STATEN ISLAND,3
+2026-12-02,Blocked Driveway,BRONX,92
+2026-12-02,Blocked Driveway,BROOKLYN,200
+2026-12-02,Blocked Driveway,MANHATTAN,16
+2026-12-02,Blocked Driveway,QUEENS,191
+2026-12-02,Blocked Driveway,STATEN ISLAND,23
+2026-12-02,Boilers,BRONX,3
+2026-12-02,Boilers,BROOKLYN,3
+2026-12-02,Boilers,MANHATTAN,7
+2026-12-02,Boilers,QUEENS,4
+2026-12-02,Bridge Condition,MANHATTAN,1
+2026-12-02,Bridge Condition,QUEENS,1
+2026-12-02,Broken Parking Meter,BRONX,1
+2026-12-02,Broken Parking Meter,MANHATTAN,3
+2026-12-02,Broken Parking Meter,QUEENS,2
+2026-12-02,Broken Parking Meter,STATEN ISLAND,1
+2026-12-02,Building/Use,BRONX,7
+2026-12-02,Building/Use,BROOKLYN,15
+2026-12-02,Building/Use,MANHATTAN,3
+2026-12-02,Building/Use,QUEENS,37
+2026-12-02,Building/Use,STATEN ISLAND,1
+2026-12-02,Bus Stop Shelter Complaint,BRONX,1
+2026-12-02,Bus Stop Shelter Complaint,BROOKLYN,2
+2026-12-02,Cannabis Retailer,BRONX,3
+2026-12-02,Cannabis Retailer,BROOKLYN,3
+2026-12-02,Cannabis Retailer,MANHATTAN,1
+2026-12-02,Cannabis Retailer,QUEENS,1
+2026-12-02,Commercial Disposal Complaint,MANHATTAN,2
+2026-12-02,Commercial Disposal Complaint,STATEN ISLAND,1
+2026-12-02,Construction Lead Dust,BROOKLYN,2
+2026-12-02,Construction Lead Dust,MANHATTAN,2
+2026-12-02,Consumer Complaint,BRONX,19
+2026-12-02,Consumer Complaint,BROOKLYN,25
+2026-12-02,Consumer Complaint,MANHATTAN,19
+2026-12-02,Consumer Complaint,QUEENS,21
+2026-12-02,Consumer Complaint,STATEN ISLAND,1
+2026-12-02,Consumer Complaint,UNSPECIFIED,2
+2026-12-02,Curb Condition,BRONX,1
+2026-12-02,Curb Condition,BROOKLYN,14
+2026-12-02,Curb Condition,MANHATTAN,2
+2026-12-02,Curb Condition,QUEENS,3
+2026-12-02,Curb Condition,STATEN ISLAND,2
+2026-12-02,Damaged Tree,BRONX,16
+2026-12-02,Damaged Tree,BROOKLYN,13
+2026-12-02,Damaged Tree,MANHATTAN,5
+2026-12-02,Damaged Tree,QUEENS,24
+2026-12-02,Damaged Tree,STATEN ISLAND,8
+2026-12-02,Day Care,BRONX,2
+2026-12-02,Day Care,BROOKLYN,3
+2026-12-02,Day Care,MANHATTAN,2
+2026-12-02,Day Care,QUEENS,1
+2026-12-02,Dead Animal,BRONX,3
+2026-12-02,Dead Animal,BROOKLYN,3
+2026-12-02,Dead Animal,MANHATTAN,6
+2026-12-02,Dead Animal,QUEENS,7
+2026-12-02,Dead Animal,STATEN ISLAND,1
+2026-12-02,Dead/Dying Tree,BRONX,5
+2026-12-02,Dead/Dying Tree,BROOKLYN,3
+2026-12-02,Dead/Dying Tree,MANHATTAN,1
+2026-12-02,Dead/Dying Tree,QUEENS,7
+2026-12-02,Dead/Dying Tree,STATEN ISLAND,6
+2026-12-02,Dead/Dying Tree,UNSPECIFIED,1
+2026-12-02,Derelict Vehicles,BRONX,5
+2026-12-02,Derelict Vehicles,BROOKLYN,12
+2026-12-02,Derelict Vehicles,MANHATTAN,1
+2026-12-02,Derelict Vehicles,QUEENS,13
+2026-12-02,Dirty Condition,BRONX,32
+2026-12-02,Dirty Condition,BROOKLYN,62
+2026-12-02,Dirty Condition,MANHATTAN,36
+2026-12-02,Dirty Condition,QUEENS,44
+2026-12-02,Dirty Condition,STATEN ISLAND,8
+2026-12-02,Door/Window,BRONX,85
+2026-12-02,Door/Window,BROOKLYN,71
+2026-12-02,Door/Window,MANHATTAN,55
+2026-12-02,Door/Window,QUEENS,24
+2026-12-02,Door/Window,STATEN ISLAND,2
+2026-12-02,Drinking,BRONX,2
+2026-12-02,Drinking,BROOKLYN,2
+2026-12-02,Drinking,QUEENS,2
+2026-12-02,Drinking Water,BRONX,1
+2026-12-02,Drinking Water,BROOKLYN,1
+2026-12-02,Drinking Water,MANHATTAN,1
+2026-12-02,Drinking Water,QUEENS,1
+2026-12-02,Drug Activity,BRONX,8
+2026-12-02,Drug Activity,BROOKLYN,5
+2026-12-02,Drug Activity,MANHATTAN,5
+2026-12-02,Drug Activity,QUEENS,4
+2026-12-02,Dumpster Complaint,BROOKLYN,2
+2026-12-02,Dumpster Complaint,MANHATTAN,2
+2026-12-02,Dumpster Complaint,QUEENS,2
+2026-12-02,Dumpster Complaint,STATEN ISLAND,1
+2026-12-02,Electric,BRONX,55
+2026-12-02,Electric,BROOKLYN,54
+2026-12-02,Electric,MANHATTAN,60
+2026-12-02,Electric,QUEENS,18
+2026-12-02,Electric,STATEN ISLAND,2
+2026-12-02,Electrical,BROOKLYN,1
+2026-12-02,Electrical,QUEENS,3
+2026-12-02,Electrical,STATEN ISLAND,1
+2026-12-02,Elevator,BRONX,17
+2026-12-02,Elevator,BROOKLYN,10
+2026-12-02,Elevator,MANHATTAN,24
+2026-12-02,Elevator,QUEENS,11
+2026-12-02,Emergency Response Team (ERT),BRONX,2
+2026-12-02,Emergency Response Team (ERT),BROOKLYN,1
+2026-12-02,Emergency Response Team (ERT),MANHATTAN,2
+2026-12-02,Emergency Response Team (ERT),QUEENS,1
+2026-12-02,Encampment,BRONX,8
+2026-12-02,Encampment,BROOKLYN,23
+2026-12-02,Encampment,MANHATTAN,87
+2026-12-02,Encampment,QUEENS,8
+2026-12-02,Ferry Complaint,UNSPECIFIED,1
+2026-12-02,Ferry Inquiry,UNSPECIFIED,1
+2026-12-02,Flooring/Stairs,BRONX,51
+2026-12-02,Flooring/Stairs,BROOKLYN,26
+2026-12-02,Flooring/Stairs,MANHATTAN,27
+2026-12-02,Flooring/Stairs,QUEENS,9
+2026-12-02,Food Establishment,BRONX,4
+2026-12-02,Food Establishment,BROOKLYN,11
+2026-12-02,Food Establishment,MANHATTAN,21
+2026-12-02,Food Establishment,QUEENS,12
+2026-12-02,Food Poisoning,BRONX,1
+2026-12-02,Food Poisoning,BROOKLYN,3
+2026-12-02,Food Poisoning,MANHATTAN,4
+2026-12-02,Food Poisoning,QUEENS,3
+2026-12-02,For Hire Vehicle Complaint,BROOKLYN,16
+2026-12-02,For Hire Vehicle Complaint,MANHATTAN,24
+2026-12-02,For Hire Vehicle Complaint,QUEENS,5
+2026-12-02,For Hire Vehicle Complaint,STATEN ISLAND,1
+2026-12-02,For Hire Vehicle Complaint,UNSPECIFIED,2
+2026-12-02,For Hire Vehicle Report,BRONX,1
+2026-12-02,For Hire Vehicle Report,QUEENS,1
+2026-12-02,General,BRONX,65
+2026-12-02,General,BROOKLYN,46
+2026-12-02,General,MANHATTAN,49
+2026-12-02,General,QUEENS,30
+2026-12-02,General,STATEN ISLAND,1
+2026-12-02,General Construction/Plumbing,BRONX,16
+2026-12-02,General Construction/Plumbing,BROOKLYN,52
+2026-12-02,General Construction/Plumbing,MANHATTAN,29
+2026-12-02,General Construction/Plumbing,QUEENS,41
+2026-12-02,General Construction/Plumbing,STATEN ISLAND,4
+2026-12-02,Graffiti,BRONX,7
+2026-12-02,Graffiti,BROOKLYN,19
+2026-12-02,Graffiti,MANHATTAN,6
+2026-12-02,Graffiti,QUEENS,7
+2026-12-02,Graffiti,STATEN ISLAND,2
+2026-12-02,Green Infrastructure,BROOKLYN,2
+2026-12-02,Hazardous Material,BRONX,2
+2026-12-02,Hazardous Material,BROOKLYN,4
+2026-12-02,Hazardous Material,MANHATTAN,4
+2026-12-02,Heat/Hot Water,BRONX,648
+2026-12-02,Heat/Hot Water,BROOKLYN,497
+2026-12-02,Heat/Hot Water,MANHATTAN,477
+2026-12-02,Heat/Hot Water,QUEENS,258
+2026-12-02,Heat/Hot Water,STATEN ISLAND,14
+2026-12-02,Highway Condition,BROOKLYN,2
+2026-12-02,Highway Condition,MANHATTAN,3
+2026-12-02,Highway Condition,QUEENS,7
+2026-12-02,Highway Sign - Damaged,BRONX,1
+2026-12-02,Highway Sign - Damaged,BROOKLYN,1
+2026-12-02,Highway Sign - Damaged,QUEENS,1
+2026-12-02,Homeless Person Assistance,BRONX,13
+2026-12-02,Homeless Person Assistance,BROOKLYN,13
+2026-12-02,Homeless Person Assistance,MANHATTAN,80
+2026-12-02,Homeless Person Assistance,QUEENS,15
 2026-12-02,Illegal Animal Kept as Pet,BRONX,1
-2026-12-02,Illegal Dumping,BROOKLYN,1
-2026-12-02,Illegal Parking,BRONX,24
-2026-12-02,Illegal Parking,BROOKLYN,35
-2026-12-02,Illegal Parking,MANHATTAN,3
-2026-12-02,Illegal Parking,QUEENS,30
-2026-12-02,Illegal Parking,STATEN ISLAND,4
-2026-12-02,Indoor Air Quality,BRONX,1
-2026-12-02,Indoor Air Quality,QUEENS,1
-2026-12-02,Lead,BROOKLYN,1
-2026-12-02,Lead,QUEENS,3
-2026-12-02,Lost Property,MANHATTAN,2
-2026-12-02,Noise,BRONX,1
-2026-12-02,Noise,BROOKLYN,6
-2026-12-02,Noise,MANHATTAN,12
-2026-12-02,Noise,QUEENS,7
-2026-12-02,Noise - Commercial,BROOKLYN,6
-2026-12-02,Noise - Commercial,MANHATTAN,7
-2026-12-02,Noise - Commercial,QUEENS,4
+2026-12-02,Illegal Dumping,BRONX,32
+2026-12-02,Illegal Dumping,BROOKLYN,40
+2026-12-02,Illegal Dumping,MANHATTAN,10
+2026-12-02,Illegal Dumping,QUEENS,45
+2026-12-02,Illegal Dumping,STATEN ISLAND,6
+2026-12-02,Illegal Fireworks,BROOKLYN,1
+2026-12-02,Illegal Fireworks,QUEENS,2
+2026-12-02,Illegal Parking,BRONX,275
+2026-12-02,Illegal Parking,BROOKLYN,727
+2026-12-02,Illegal Parking,MANHATTAN,208
+2026-12-02,Illegal Parking,QUEENS,557
+2026-12-02,Illegal Parking,STATEN ISLAND,52
+2026-12-02,Illegal Parking,UNSPECIFIED,1
+2026-12-02,Illegal Posting,BROOKLYN,14
+2026-12-02,Illegal Posting,MANHATTAN,1
+2026-12-02,Illegal Posting,QUEENS,2
+2026-12-02,Illegal Posting,STATEN ISLAND,3
+2026-12-02,Illegal Tree Damage,BRONX,1
+2026-12-02,Illegal Tree Damage,BROOKLYN,2
+2026-12-02,Illegal Tree Damage,MANHATTAN,2
+2026-12-02,Illegal Tree Damage,QUEENS,4
+2026-12-02,Illegal Tree Damage,STATEN ISLAND,2
+2026-12-02,Indoor Air Quality,BRONX,8
+2026-12-02,Indoor Air Quality,BROOKLYN,9
+2026-12-02,Indoor Air Quality,MANHATTAN,8
+2026-12-02,Indoor Air Quality,QUEENS,13
+2026-12-02,Indoor Sewage,BRONX,1
+2026-12-02,Indoor Sewage,BROOKLYN,1
+2026-12-02,Indoor Sewage,MANHATTAN,1
+2026-12-02,Indoor Sewage,QUEENS,1
+2026-12-02,Industrial Waste,QUEENS,1
+2026-12-02,Investigations and Discipline (IAD),BROOKLYN,2
+2026-12-02,Investigations and Discipline (IAD),QUEENS,3
+2026-12-02,Lead,BRONX,2
+2026-12-02,Lead,BROOKLYN,22
+2026-12-02,Lead,MANHATTAN,12
+2026-12-02,Lead,QUEENS,19
+2026-12-02,Lead,STATEN ISLAND,1
+2026-12-02,LinkNYC,BRONX,1
+2026-12-02,LinkNYC,BROOKLYN,1
+2026-12-02,Litter Basket Complaint,BROOKLYN,2
+2026-12-02,Litter Basket Complaint,MANHATTAN,1
+2026-12-02,Litter Basket Request,BROOKLYN,2
+2026-12-02,Litter Basket Request,MANHATTAN,3
+2026-12-02,Litter Basket Request,STATEN ISLAND,1
+2026-12-02,Lost Property,MANHATTAN,12
+2026-12-02,Lost Property,QUEENS,5
+2026-12-02,Lot Condition,MANHATTAN,1
+2026-12-02,Maintenance or Facility,BRONX,3
+2026-12-02,Maintenance or Facility,BROOKLYN,17
+2026-12-02,Maintenance or Facility,MANHATTAN,18
+2026-12-02,Maintenance or Facility,QUEENS,13
+2026-12-02,Maintenance or Facility,STATEN ISLAND,4
+2026-12-02,Missed Collection,BRONX,32
+2026-12-02,Missed Collection,BROOKLYN,66
+2026-12-02,Missed Collection,MANHATTAN,13
+2026-12-02,Missed Collection,QUEENS,58
+2026-12-02,Missed Collection,STATEN ISLAND,32
+2026-12-02,Mobile Food Vendor,BROOKLYN,4
+2026-12-02,Mobile Food Vendor,MANHATTAN,4
+2026-12-02,Mobile Food Vendor,QUEENS,2
+2026-12-02,Mold,BROOKLYN,1
+2026-12-02,New Tree Request,BRONX,1
+2026-12-02,New Tree Request,BROOKLYN,1
+2026-12-02,New Tree Request,QUEENS,4
+2026-12-02,New Tree Request,STATEN ISLAND,2
+2026-12-02,Noise,BRONX,17
+2026-12-02,Noise,BROOKLYN,78
+2026-12-02,Noise,MANHATTAN,86
+2026-12-02,Noise,QUEENS,41
+2026-12-02,Noise,STATEN ISLAND,5
+2026-12-02,Noise - Commercial,BRONX,8
+2026-12-02,Noise - Commercial,BROOKLYN,38
+2026-12-02,Noise - Commercial,MANHATTAN,56
+2026-12-02,Noise - Commercial,QUEENS,15
+2026-12-02,Noise - Commercial,STATEN ISLAND,2
+2026-12-02,Noise - Helicopter,BROOKLYN,4
+2026-12-02,Noise - Helicopter,MANHATTAN,40
+2026-12-02,Noise - House of Worship,BROOKLYN,2
+2026-12-02,Noise - House of Worship,MANHATTAN,1
 2026-12-02,Noise - House of Worship,QUEENS,1
-2026-12-02,Noise - Residential,BRONX,49
-2026-12-02,Noise - Residential,BROOKLYN,28
-2026-12-02,Noise - Residential,MANHATTAN,9
-2026-12-02,Noise - Residential,QUEENS,17
-2026-12-02,Noise - Street/Sidewalk,BRONX,6
-2026-12-02,Noise - Street/Sidewalk,BROOKLYN,9
-2026-12-02,Noise - Street/Sidewalk,MANHATTAN,14
-2026-12-02,Noise - Street/Sidewalk,QUEENS,5
-2026-12-02,Noise - Street/Sidewalk,STATEN ISLAND,1
-2026-12-02,Noise - Vehicle,BRONX,5
-2026-12-02,Noise - Vehicle,BROOKLYN,4
-2026-12-02,Noise - Vehicle,QUEENS,4
-2026-12-02,Non-Emergency Police Matter,BRONX,1
-2026-12-02,Non-Emergency Police Matter,BROOKLYN,1
-2026-12-02,Non-Emergency Police Matter,MANHATTAN,2
-2026-12-02,Non-Emergency Police Matter,QUEENS,1
-2026-12-02,Paint/Plaster,BROOKLYN,1
-2026-12-02,Paint/Plaster,MANHATTAN,2
-2026-12-02,Paint/Plaster,QUEENS,2
-2026-12-02,Plumbing,BRONX,7
-2026-12-02,Plumbing,MANHATTAN,6
-2026-12-02,Plumbing,QUEENS,1
-2026-12-02,Rodent,BROOKLYN,1
-2026-12-02,Safety,BRONX,1
-2026-12-02,Safety,BROOKLYN,1
-2026-12-02,Sanitation Worker or Vehicle Complaint,BROOKLYN,1
-2026-12-02,Sewer Maintenance,QUEENS,1
-2026-12-02,Sidewalk Condition,MANHATTAN,1
+2026-12-02,Noise - Park,BRONX,1
+2026-12-02,Noise - Park,BROOKLYN,2
+2026-12-02,Noise - Park,MANHATTAN,2
+2026-12-02,Noise - Residential,BRONX,277
+2026-12-02,Noise - Residential,BROOKLYN,278
+2026-12-02,Noise - Residential,MANHATTAN,151
+2026-12-02,Noise - Residential,QUEENS,127
+2026-12-02,Noise - Residential,STATEN ISLAND,16
+2026-12-02,Noise - Street/Sidewalk,BRONX,46
+2026-12-02,Noise - Street/Sidewalk,BROOKLYN,66
+2026-12-02,Noise - Street/Sidewalk,MANHATTAN,90
+2026-12-02,Noise - Street/Sidewalk,QUEENS,21
+2026-12-02,Noise - Street/Sidewalk,STATEN ISLAND,5
+2026-12-02,Noise - Vehicle,BRONX,19
+2026-12-02,Noise - Vehicle,BROOKLYN,26
+2026-12-02,Noise - Vehicle,MANHATTAN,20
+2026-12-02,Noise - Vehicle,QUEENS,65
+2026-12-02,Noise - Vehicle,STATEN ISLAND,6
+2026-12-02,Non-Emergency Police Matter,BRONX,5
+2026-12-02,Non-Emergency Police Matter,BROOKLYN,16
+2026-12-02,Non-Emergency Police Matter,MANHATTAN,14
+2026-12-02,Non-Emergency Police Matter,QUEENS,14
+2026-12-02,Non-Emergency Police Matter,STATEN ISLAND,4
+2026-12-02,Non-Residential Heat,BROOKLYN,2
+2026-12-02,Non-Residential Heat,MANHATTAN,3
+2026-12-02,Non-Residential Heat,QUEENS,2
+2026-12-02,Obstruction,BRONX,3
+2026-12-02,Obstruction,BROOKLYN,18
+2026-12-02,Obstruction,MANHATTAN,8
+2026-12-02,Obstruction,QUEENS,24
+2026-12-02,Obstruction,STATEN ISLAND,11
+2026-12-02,Outdoor Dining,BROOKLYN,1
+2026-12-02,Outdoor Dining,MANHATTAN,2
+2026-12-02,Outdoor Dining,QUEENS,2
+2026-12-02,Outside Building,BRONX,1
+2026-12-02,Outside Building,BROOKLYN,1
+2026-12-02,Outside Building,MANHATTAN,1
+2026-12-02,Outside Building,QUEENS,2
+2026-12-02,Overgrown Tree/Branches,BRONX,5
+2026-12-02,Overgrown Tree/Branches,BROOKLYN,12
+2026-12-02,Overgrown Tree/Branches,MANHATTAN,1
+2026-12-02,Overgrown Tree/Branches,QUEENS,8
+2026-12-02,Overgrown Tree/Branches,STATEN ISLAND,5
+2026-12-02,Paint/Plaster,BRONX,119
+2026-12-02,Paint/Plaster,BROOKLYN,84
+2026-12-02,Paint/Plaster,MANHATTAN,64
+2026-12-02,Paint/Plaster,QUEENS,39
+2026-12-02,Paint/Plaster,STATEN ISLAND,4
+2026-12-02,Panhandling,BRONX,11
+2026-12-02,Panhandling,BROOKLYN,3
+2026-12-02,Panhandling,MANHATTAN,10
+2026-12-02,Panhandling,QUEENS,3
+2026-12-02,Panhandling,STATEN ISLAND,3
+2026-12-02,Pet Sale,QUEENS,1
+2026-12-02,Plumbing,BRONX,117
+2026-12-02,Plumbing,BROOKLYN,68
+2026-12-02,Plumbing,MANHATTAN,122
+2026-12-02,Plumbing,QUEENS,46
+2026-12-02,Plumbing,STATEN ISLAND,7
+2026-12-02,Real Time Enforcement,BRONX,4
+2026-12-02,Real Time Enforcement,BROOKLYN,8
+2026-12-02,Real Time Enforcement,MANHATTAN,10
+2026-12-02,Real Time Enforcement,QUEENS,2
+2026-12-02,Recycling Basket Complaint,BRONX,1
+2026-12-02,Residential Disposal Complaint,BRONX,5
+2026-12-02,Residential Disposal Complaint,BROOKLYN,14
+2026-12-02,Residential Disposal Complaint,MANHATTAN,4
+2026-12-02,Residential Disposal Complaint,QUEENS,10
+2026-12-02,Residential Disposal Complaint,STATEN ISLAND,4
+2026-12-02,Rodent,BRONX,7
+2026-12-02,Rodent,BROOKLYN,37
+2026-12-02,Rodent,MANHATTAN,19
+2026-12-02,Rodent,QUEENS,14
+2026-12-02,Rodent,STATEN ISLAND,2
+2026-12-02,Root/Sewer/Sidewalk Condition,BRONX,8
+2026-12-02,Root/Sewer/Sidewalk Condition,BROOKLYN,4
+2026-12-02,Root/Sewer/Sidewalk Condition,MANHATTAN,3
+2026-12-02,Root/Sewer/Sidewalk Condition,QUEENS,8
+2026-12-02,Root/Sewer/Sidewalk Condition,STATEN ISLAND,4
+2026-12-02,Safety,BRONX,10
+2026-12-02,Safety,BROOKLYN,19
+2026-12-02,Safety,MANHATTAN,10
+2026-12-02,Safety,QUEENS,13
+2026-12-02,Sanitation Worker or Vehicle Complaint,BRONX,1
+2026-12-02,Sanitation Worker or Vehicle Complaint,BROOKLYN,2
+2026-12-02,Sanitation Worker or Vehicle Complaint,MANHATTAN,2
+2026-12-02,Sanitation Worker or Vehicle Complaint,QUEENS,5
+2026-12-02,Scaffold Safety,BRONX,1
+2026-12-02,Scaffold Safety,BROOKLYN,1
+2026-12-02,Sewer Maintenance,BRONX,13
+2026-12-02,Sewer Maintenance,BROOKLYN,18
+2026-12-02,Sewer Maintenance,MANHATTAN,21
+2026-12-02,Sewer Maintenance,QUEENS,22
+2026-12-02,Sewer Maintenance,STATEN ISLAND,13
+2026-12-02,Sidewalk Condition,BRONX,8
+2026-12-02,Sidewalk Condition,BROOKLYN,48
+2026-12-02,Sidewalk Condition,MANHATTAN,22
+2026-12-02,Sidewalk Condition,QUEENS,23
+2026-12-02,Sidewalk Condition,STATEN ISLAND,5
+2026-12-02,Smoking or Vaping,BRONX,4
+2026-12-02,Smoking or Vaping,BROOKLYN,4
+2026-12-02,Smoking or Vaping,MANHATTAN,5
 2026-12-02,Smoking or Vaping,QUEENS,1
-2026-12-02,Street Condition,BRONX,1
-2026-12-02,Street Condition,BROOKLYN,2
-2026-12-02,Street Condition,QUEENS,7
-2026-12-02,Taxi Complaint,QUEENS,2
-2026-12-02,Tobacco or Non-Tobacco Sale,BRONX,1
-2026-12-02,Traffic,QUEENS,1
-2026-12-02,Traffic Signal Condition,BROOKLYN,1
-2026-12-02,Unsanitary Condition,BRONX,5
-2026-12-02,Unsanitary Condition,BROOKLYN,5
-2026-12-02,Unsanitary Condition,MANHATTAN,2
-2026-12-02,Unsanitary Condition,QUEENS,1
-2026-12-02,Urinating in Public,QUEENS,1
-2026-12-02,Vendor Enforcement,QUEENS,1
-2026-12-02,Water Leak,BRONX,1
-2026-12-02,Water Leak,QUEENS,2
-2026-12-02,Water Maintenance,BROOKLYN,1
-2026-12-02,Water Maintenance,STATEN ISLAND,3
+2026-12-02,Special Projects Inspection Team (SPIT),BRONX,1
+2026-12-02,Special Projects Inspection Team (SPIT),BROOKLYN,7
+2026-12-02,Special Projects Inspection Team (SPIT),MANHATTAN,3
+2026-12-02,Special Projects Inspection Team (SPIT),QUEENS,6
+2026-12-02,Street Condition,BRONX,23
+2026-12-02,Street Condition,BROOKLYN,55
+2026-12-02,Street Condition,MANHATTAN,48
+2026-12-02,Street Condition,QUEENS,76
+2026-12-02,Street Condition,STATEN ISLAND,15
+2026-12-02,Street Light Condition,BRONX,30
+2026-12-02,Street Light Condition,BROOKLYN,40
+2026-12-02,Street Light Condition,MANHATTAN,25
+2026-12-02,Street Light Condition,QUEENS,38
+2026-12-02,Street Light Condition,STATEN ISLAND,20
+2026-12-02,Street Sign - Damaged,BRONX,9
+2026-12-02,Street Sign - Damaged,BROOKLYN,9
+2026-12-02,Street Sign - Damaged,MANHATTAN,2
+2026-12-02,Street Sign - Damaged,QUEENS,7
+2026-12-02,Street Sign - Damaged,STATEN ISLAND,1
+2026-12-02,Street Sign - Dangling,BRONX,3
+2026-12-02,Street Sign - Dangling,BROOKLYN,6
+2026-12-02,Street Sign - Dangling,MANHATTAN,4
+2026-12-02,Street Sign - Dangling,QUEENS,6
+2026-12-02,Street Sign - Dangling,STATEN ISLAND,2
+2026-12-02,Street Sign - Missing,BRONX,5
+2026-12-02,Street Sign - Missing,BROOKLYN,5
+2026-12-02,Street Sign - Missing,MANHATTAN,2
+2026-12-02,Street Sign - Missing,QUEENS,4
+2026-12-02,Street Sweeping Complaint,BRONX,6
+2026-12-02,Street Sweeping Complaint,BROOKLYN,20
+2026-12-02,Street Sweeping Complaint,MANHATTAN,3
+2026-12-02,Street Sweeping Complaint,QUEENS,11
+2026-12-02,Tattooing,MANHATTAN,1
+2026-12-02,Tattooing,QUEENS,1
+2026-12-02,Taxi Complaint,MANHATTAN,14
+2026-12-02,Taxi Complaint,QUEENS,28
+2026-12-02,Taxi Complaint,UNSPECIFIED,2
+2026-12-02,Taxi Compliment,UNSPECIFIED,1
+2026-12-02,Tobacco or Non-Tobacco Sale,BRONX,2
+2026-12-02,Traffic,BRONX,2
+2026-12-02,Traffic,BROOKLYN,6
+2026-12-02,Traffic,MANHATTAN,83
+2026-12-02,Traffic,QUEENS,13
+2026-12-02,Traffic,STATEN ISLAND,4
+2026-12-02,Traffic Signal Condition,BRONX,15
+2026-12-02,Traffic Signal Condition,BROOKLYN,38
+2026-12-02,Traffic Signal Condition,MANHATTAN,29
+2026-12-02,Traffic Signal Condition,QUEENS,15
+2026-12-02,Traffic Signal Condition,STATEN ISLAND,8
+2026-12-02,Unleashed Dog,BROOKLYN,1
+2026-12-02,Unleashed Dog,MANHATTAN,1
+2026-12-02,Unsanitary Animal Pvt Property,BRONX,3
+2026-12-02,Unsanitary Animal Pvt Property,BROOKLYN,2
+2026-12-02,Unsanitary Animal Pvt Property,STATEN ISLAND,1
+2026-12-02,Unsanitary Condition,BRONX,175
+2026-12-02,Unsanitary Condition,BROOKLYN,159
+2026-12-02,Unsanitary Condition,MANHATTAN,116
+2026-12-02,Unsanitary Condition,QUEENS,58
+2026-12-02,Unsanitary Condition,STATEN ISLAND,8
+2026-12-02,Unsanitary Pigeon Condition,BRONX,1
+2026-12-02,Unsanitary Pigeon Condition,MANHATTAN,1
+2026-12-02,Unsanitary Pigeon Condition,QUEENS,1
+2026-12-02,Uprooted Stump,QUEENS,1
+2026-12-02,Uprooted Stump,STATEN ISLAND,1
+2026-12-02,Urinating in Public,BROOKLYN,1
+2026-12-02,Urinating in Public,QUEENS,7
+2026-12-02,Vendor Enforcement,BRONX,10
+2026-12-02,Vendor Enforcement,BROOKLYN,22
+2026-12-02,Vendor Enforcement,MANHATTAN,50
+2026-12-02,Vendor Enforcement,QUEENS,20
+2026-12-02,Violation of Park Rules,MANHATTAN,5
+2026-12-02,Water Conservation,BRONX,1
+2026-12-02,Water Conservation,MANHATTAN,1
+2026-12-02,Water Conservation,QUEENS,5
+2026-12-02,Water Conservation,STATEN ISLAND,1
+2026-12-02,Water Leak,BRONX,71
+2026-12-02,Water Leak,BROOKLYN,52
+2026-12-02,Water Leak,MANHATTAN,46
+2026-12-02,Water Leak,QUEENS,21
+2026-12-02,Water Leak,STATEN ISLAND,4
+2026-12-02,Water Maintenance,BRONX,19
+2026-12-02,Water Maintenance,BROOKLYN,45
+2026-12-02,Water Maintenance,MANHATTAN,31
+2026-12-02,Water Maintenance,QUEENS,65
+2026-12-02,Water Maintenance,STATEN ISLAND,37
+2026-12-02,Water Quality,BRONX,3
+2026-12-02,Water Quality,BROOKLYN,3
+2026-12-02,Water Quality,QUEENS,2
+2026-12-02,Window Guard,BROOKLYN,1
+2026-12-02,Wood Pile Remaining,BROOKLYN,2
+2026-12-02,Wood Pile Remaining,STATEN ISLAND,1
+2026-12-03,Abandoned Vehicle,BROOKLYN,1
+2026-12-03,Abandoned Vehicle,QUEENS,1
+2026-12-03,Air Quality,BROOKLYN,1
+2026-12-03,Appliance,BROOKLYN,1
+2026-12-03,Appliance,MANHATTAN,1
+2026-12-03,Blocked Driveway,BRONX,3
+2026-12-03,Blocked Driveway,BROOKLYN,17
+2026-12-03,Blocked Driveway,QUEENS,8
+2026-12-03,Cannabis Retailer,BRONX,2
+2026-12-03,Consumer Complaint,MANHATTAN,1
+2026-12-03,Damaged Tree,BRONX,1
+2026-12-03,Dirty Condition,BROOKLYN,1
+2026-12-03,Door/Window,BRONX,3
+2026-12-03,Door/Window,BROOKLYN,2
+2026-12-03,Door/Window,MANHATTAN,1
+2026-12-03,Drinking,BRONX,1
+2026-12-03,Drinking,MANHATTAN,1
+2026-12-03,Electric,QUEENS,2
+2026-12-03,Encampment,BROOKLYN,2
+2026-12-03,Encampment,MANHATTAN,5
+2026-12-03,Flooring/Stairs,BRONX,1
+2026-12-03,Food Establishment,BROOKLYN,1
+2026-12-03,Food Establishment,MANHATTAN,1
+2026-12-03,For Hire Vehicle Complaint,QUEENS,1
+2026-12-03,General,BRONX,2
+2026-12-03,General,BROOKLYN,2
+2026-12-03,General,QUEENS,2
+2026-12-03,Graffiti,MANHATTAN,1
+2026-12-03,Heat/Hot Water,BRONX,28
+2026-12-03,Heat/Hot Water,BROOKLYN,20
+2026-12-03,Heat/Hot Water,MANHATTAN,25
+2026-12-03,Heat/Hot Water,QUEENS,14
+2026-12-03,Heat/Hot Water,STATEN ISLAND,1
+2026-12-03,Homeless Person Assistance,MANHATTAN,3
+2026-12-03,Illegal Dumping,QUEENS,2
+2026-12-03,Illegal Parking,BRONX,20
+2026-12-03,Illegal Parking,BROOKLYN,40
+2026-12-03,Illegal Parking,MANHATTAN,7
+2026-12-03,Illegal Parking,QUEENS,30
+2026-12-03,Illegal Parking,STATEN ISLAND,3
+2026-12-03,Indoor Air Quality,BRONX,2
+2026-12-03,Lead,MANHATTAN,2
+2026-12-03,Maintenance or Facility,MANHATTAN,1
+2026-12-03,Missed Collection,QUEENS,1
+2026-12-03,New Tree Request,MANHATTAN,1
+2026-12-03,Noise,BRONX,1
+2026-12-03,Noise,BROOKLYN,5
+2026-12-03,Noise,MANHATTAN,36
+2026-12-03,Noise - Commercial,BRONX,2
+2026-12-03,Noise - Commercial,BROOKLYN,6
+2026-12-03,Noise - Commercial,MANHATTAN,4
+2026-12-03,Noise - Commercial,QUEENS,4
+2026-12-03,Noise - Park,QUEENS,1
+2026-12-03,Noise - Residential,BRONX,39
+2026-12-03,Noise - Residential,BROOKLYN,29
+2026-12-03,Noise - Residential,MANHATTAN,24
+2026-12-03,Noise - Residential,QUEENS,27
+2026-12-03,Noise - Residential,STATEN ISLAND,1
+2026-12-03,Noise - Residential,UNSPECIFIED,1
+2026-12-03,Noise - Street/Sidewalk,BRONX,7
+2026-12-03,Noise - Street/Sidewalk,BROOKLYN,9
+2026-12-03,Noise - Street/Sidewalk,MANHATTAN,16
+2026-12-03,Noise - Street/Sidewalk,QUEENS,3
+2026-12-03,Noise - Vehicle,BROOKLYN,2
+2026-12-03,Noise - Vehicle,MANHATTAN,7
+2026-12-03,Noise - Vehicle,QUEENS,1
+2026-12-03,Non-Emergency Police Matter,QUEENS,1
+2026-12-03,Non-Emergency Police Matter,STATEN ISLAND,1
+2026-12-03,Obstruction,MANHATTAN,1
+2026-12-03,Obstruction,QUEENS,1
+2026-12-03,Paint/Plaster,BRONX,2
+2026-12-03,Paint/Plaster,BROOKLYN,1
+2026-12-03,Paint/Plaster,MANHATTAN,3
+2026-12-03,Paint/Plaster,QUEENS,1
+2026-12-03,Plumbing,BRONX,2
+2026-12-03,Plumbing,BROOKLYN,2
+2026-12-03,Plumbing,MANHATTAN,3
+2026-12-03,Plumbing,QUEENS,1
+2026-12-03,Rodent,BRONX,2
+2026-12-03,Rodent,MANHATTAN,3
+2026-12-03,Sanitation Worker or Vehicle Complaint,MANHATTAN,4
+2026-12-03,Sanitation Worker or Vehicle Complaint,QUEENS,1
+2026-12-03,Sewer Maintenance,BROOKLYN,1
+2026-12-03,Sewer Maintenance,MANHATTAN,1
+2026-12-03,Sidewalk Condition,BRONX,1
+2026-12-03,Smoking or Vaping,BRONX,1
+2026-12-03,Smoking or Vaping,MANHATTAN,1
+2026-12-03,Street Condition,BRONX,2
+2026-12-03,Street Condition,BROOKLYN,3
+2026-12-03,Street Condition,MANHATTAN,2
+2026-12-03,Street Condition,QUEENS,3
+2026-12-03,Street Light Condition,BRONX,3
+2026-12-03,Street Light Condition,MANHATTAN,1
+2026-12-03,Street Sign - Missing,QUEENS,1
+2026-12-03,Tobacco or Non-Tobacco Sale,BRONX,1
+2026-12-03,Traffic Signal Condition,BROOKLYN,1
+2026-12-03,Traffic Signal Condition,MANHATTAN,1
+2026-12-03,Unsanitary Condition,BRONX,4
+2026-12-03,Unsanitary Condition,BROOKLYN,5
+2026-12-03,Unsanitary Condition,MANHATTAN,3
+2026-12-03,Unsanitary Condition,QUEENS,2
+2026-12-03,Vendor Enforcement,BROOKLYN,1
+2026-12-03,Vendor Enforcement,MANHATTAN,1
+2026-12-03,Vendor Enforcement,QUEENS,1
+2026-12-03,Water Leak,BRONX,3
+2026-12-03,Water Leak,BROOKLYN,1
+2026-12-03,Water Leak,MANHATTAN,1
+2026-12-03,Water Maintenance,BROOKLYN,1
+2026-12-03,Water Maintenance,MANHATTAN,1
