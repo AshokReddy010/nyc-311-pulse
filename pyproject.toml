@@ -1,20 +1,19 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "nyc-311-pulse"
-version = "1.0.0"
+version = "1.1.0"
 description = "A daily pulse of New York City 311 service requests: what is unusual today, trends, and how fast agencies close requests."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
 authors = [{ name = "Ashok Reddy" }]
 requires-python = ">=3.11"
 dependencies = ["pandas>=2.0"]
 keywords = ["nyc", "311", "open data", "civic analytics", "anomaly detection"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
   "Topic :: Database",
   "Intended Audience :: Developers",
 ]
