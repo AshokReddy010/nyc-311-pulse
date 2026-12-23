@@ -72,7 +72,7 @@ def latest_complete_day(counts: pd.DataFrame) -> date | None:
     daily = counts.groupby("day")["n"].sum()
     daily.index = pd.to_datetime(daily.index)
     for ts in sorted(daily.index, reverse=True)[:7]:
-        same = daily[(daily.index < ts) & (pd.DatetimeIndex(daily.index).dayofweek == ts.dayofweek)].tail(WEEKS)
+        same = daily[(daily.index < ts) & (pd.DatetimeIndex(daily.index).day_of_week == ts.day_of_week)].tail(WEEKS)
         if len(same) < 3 or daily[ts] >= 0.6 * median(same.tolist()):
             return ts.date()
     return daily.index.max().date()
@@ -107,7 +107,7 @@ def build(data: Path, site: Path, today: date) -> dict[str, Any]:
     }
 
     weekly = (
-        counts.assign(week=counts["date"] - pd.to_timedelta(counts["date"].dt.dayofweek, unit="D"))
+        counts.assign(week=counts["date"] - pd.to_timedelta(counts["date"].dt.day_of_week, unit="D"))
         .groupby(["week", "borough"])["n"]
         .sum()
         .unstack(fill_value=0)
@@ -115,7 +115,7 @@ def build(data: Path, site: Path, today: date) -> dict[str, Any]:
     first = counts["date"].min()
     weekly = weekly[weekly.index >= first]  # drop a partial first week
     last_full = (
-        dts - pd.Timedelta(days=dts.dayofweek) - (pd.Timedelta(0) if dts.dayofweek == 6 else pd.Timedelta(weeks=1))
+        dts - pd.Timedelta(days=dts.day_of_week) - (pd.Timedelta(0) if dts.day_of_week == 6 else pd.Timedelta(weeks=1))
     )
     weekly = weekly[weekly.index <= last_full]  # and a partial last week
     trend = {
