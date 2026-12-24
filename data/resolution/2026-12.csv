@@ -142,7 +142,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-02,DEP,Noise,227,221,97,144,197,39.23,173.97
 2026-12-02,DEP,Sewer Maintenance,87,78,61,66,74,3.94,123.33
 2026-12-02,DEP,Water Conservation,8,8,7,8,8,4.94,24.36
-2026-12-02,DEP,Water Maintenance,197,166,129,140,147,4.99,173.35
+2026-12-02,DEP,Water Maintenance,197,167,129,139,146,5.1,177.39
 2026-12-02,DEP,Water Quality,8,8,4,6,7,23.97,204.69
 2026-12-02,DHS,Encampment,126,126,126,126,126,3.89,6.83
 2026-12-02,DHS,Homeless Person Assistance,121,121,107,117,121,7.12,24.95
@@ -171,7 +171,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-02,DOHMH,Mold,1,1,0,1,1,48.79,48.79
 2026-12-02,DOHMH,Non-Residential Heat,7,0,0,0,0,,
 2026-12-02,DOHMH,Pet Sale,1,0,0,0,0,,
-2026-12-02,DOHMH,Rodent,79,38,0,10,20,156.17,348.89
+2026-12-02,DOHMH,Rodent,79,39,0,10,20,156.82,371.49
 2026-12-02,DOHMH,Smoking or Vaping,14,1,1,1,1,23.91,23.91
 2026-12-02,DOHMH,Tattooing,2,0,0,0,0,,
 2026-12-02,DOHMH,Tobacco or Non-Tobacco Sale,2,0,0,0,0,,
@@ -179,7 +179,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-02,DOHMH,Unsanitary Animal Pvt Property,6,3,1,1,2,127.43,177.33
 2026-12-02,DOHMH,Unsanitary Pigeon Condition,3,1,0,1,1,60.77,60.77
 2026-12-02,DOHMH,Window Guard,1,1,0,1,1,24.3,24.3
-2026-12-02,DOT,Bench,1,0,0,0,0,,
+2026-12-02,DOT,Bench,1,1,0,0,0,481.56,481.56
 2026-12-02,DOT,Bike Rack,3,3,3,3,3,5.51,13.05
 2026-12-02,DOT,Bridge Condition,2,2,2,2,2,1.94,2.86
 2026-12-02,DOT,Broken Parking Meter,7,7,0,1,7,138.43,141.42
@@ -229,19 +229,19 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-02,DSNY,Street Sweeping Complaint,40,40,4,22,36,62.5,147.32
 2026-12-02,DSNY,Vendor Enforcement,102,102,102,102,102,0.3,0.54
 2026-12-02,EDC,Noise - Helicopter,44,0,0,0,0,,
-2026-12-02,HPD,Appliance,109,60,1,11,31,164.74,378.09
-2026-12-02,HPD,Door/Window,237,119,2,25,54,183.1,377.92
-2026-12-02,HPD,Electric,189,81,2,27,48,137.98,301.02
+2026-12-02,HPD,Appliance,109,63,1,11,31,182.91,397.46
+2026-12-02,HPD,Door/Window,237,133,2,25,54,188.04,461.52
+2026-12-02,HPD,Electric,189,89,2,27,48,139.75,384.42
 2026-12-02,HPD,Elevator,8,5,0,1,1,236.71,248.37
-2026-12-02,HPD,Flooring/Stairs,113,57,2,14,30,144.2,377.29
-2026-12-02,HPD,General,191,75,1,14,40,159.28,369.15
+2026-12-02,HPD,Flooring/Stairs,113,64,2,14,30,197.73,453.03
+2026-12-02,HPD,General,191,78,1,14,40,160.61,401.19
 2026-12-02,HPD,Heat/Hot Water,1894,1629,104,668,1629,84.62,114.3
 2026-12-02,HPD,Outside Building,5,3,0,0,1,238.17,238.17
-2026-12-02,HPD,Paint/Plaster,310,181,7,56,105,134.84,332.62
-2026-12-02,HPD,Plumbing,350,205,5,60,126,139.18,379.26
-2026-12-02,HPD,Safety,52,29,0,9,23,116.28,196.88
-2026-12-02,HPD,Unsanitary Condition,516,238,6,37,101,187.71,378.76
-2026-12-02,HPD,Water Leak,194,107,3,23,58,140.29,348.95
+2026-12-02,HPD,Paint/Plaster,310,187,7,56,105,137.98,359.8
+2026-12-02,HPD,Plumbing,350,217,5,60,126,143.7,402.31
+2026-12-02,HPD,Safety,52,33,0,9,23,137.98,461.6
+2026-12-02,HPD,Unsanitary Condition,516,256,6,37,101,191.05,425.8
+2026-12-02,HPD,Water Leak,194,113,3,23,58,144.2,378.42
 2026-12-02,NYPD,Abandoned Vehicle,254,254,244,254,254,2.02,8.09
 2026-12-02,NYPD,Animal-Abuse,40,40,39,40,40,1.35,6.07
 2026-12-02,NYPD,Bike/Roller/Skate,5,5,5,5,5,1.54,6.84
@@ -276,17 +276,17 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-03,DEP,Noise,270,264,41,87,174,101.76,187.34
 2026-12-03,DEP,Sewer Maintenance,67,54,40,43,50,2.36,150.45
 2026-12-03,DEP,Water Conservation,5,5,3,4,5,19.6,90.11
-2026-12-03,DEP,Water Maintenance,135,117,82,92,108,6.88,140.44
+2026-12-03,DEP,Water Maintenance,135,117,81,91,107,7.28,153.16
 2026-12-03,DEP,Water Quality,2,2,1,1,1,166.79,297.25
 2026-12-03,DHS,Encampment,136,136,136,136,136,6.07,8.33
 2026-12-03,DHS,Homeless Person Assistance,114,114,96,104,112,5.57,45.61
 2026-12-03,DOB,BEST/Site Safety,5,5,5,5,5,8.63,10.18
 2026-12-03,DOB,Boilers,7,7,4,4,5,0.0,279.91
-2026-12-03,DOB,Building/Use,84,84,66,66,71,0.0,229.48
+2026-12-03,DOB,Building/Use,84,84,64,64,69,0.0,273.03
 2026-12-03,DOB,Electrical,6,6,2,2,2,247.78,311.73
 2026-12-03,DOB,Elevator,50,50,46,46,49,9.27,16.02
 2026-12-03,DOB,Emergency Response Team (ERT),9,9,6,6,8,0.0,130.88
-2026-12-03,DOB,General Construction/Plumbing,150,150,109,114,132,7.72,257.32
+2026-12-03,DOB,General Construction/Plumbing,150,150,106,111,129,7.87,272.31
 2026-12-03,DOB,Investigations and Discipline (IAD),3,3,0,0,1,179.72,233.36
 2026-12-03,DOB,Plumbing,7,7,2,2,7,85.93,113.31
 2026-12-03,DOB,Real Time Enforcement,24,24,21,22,24,0.0,45.68
@@ -306,8 +306,8 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-03,DOHMH,Mobile Food Vendor,5,0,0,0,0,,
 2026-12-03,DOHMH,Non-Residential Heat,8,0,0,0,0,,
 2026-12-03,DOHMH,Pet Sale,1,0,0,0,0,,
-2026-12-03,DOHMH,Rodent,90,46,0,6,33,120.54,317.7
-2026-12-03,DOHMH,Smoking or Vaping,23,1,0,1,1,31.37,31.37
+2026-12-03,DOHMH,Rodent,90,48,0,6,33,122.71,324.2
+2026-12-03,DOHMH,Smoking or Vaping,23,2,0,1,1,236.94,401.4
 2026-12-03,DOHMH,Tobacco or Non-Tobacco Sale,1,0,0,0,0,,
 2026-12-03,DOHMH,Unleashed Dog,5,0,0,0,0,,
 2026-12-03,DOHMH,Unsanitary Animal Pvt Property,9,6,0,0,5,147.02,167.76
@@ -323,13 +323,13 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-03,DOT,Outdoor Dining,9,2,0,0,0,345.22,415.93
 2026-12-03,DOT,Sidewalk Condition,91,82,10,16,52,151.22,301.53
 2026-12-03,DOT,Street Condition,197,186,109,122,178,22.39,134.21
-2026-12-03,DOT,Street Light Condition,230,75,3,3,17,239.55,279.61
+2026-12-03,DOT,Street Light Condition,230,81,3,3,17,239.7,326.05
 2026-12-03,DOT,Street Sign - Damaged,30,26,6,7,20,120.68,270.52
 2026-12-03,DOT,Street Sign - Dangling,11,11,1,2,9,111.58,262.48
 2026-12-03,DOT,Street Sign - Missing,11,8,3,3,7,124.71,219.69
 2026-12-03,DOT,Traffic Signal Condition,133,133,119,127,130,2.35,23.81
 2026-12-03,DPR,Animal in a Park,24,22,19,20,20,1.72,27.91
-2026-12-03,DPR,Damaged Tree,53,34,10,15,26,90.49,268.97
+2026-12-03,DPR,Damaged Tree,53,36,10,15,26,91.84,332.3
 2026-12-03,DPR,Dead/Dying Tree,18,9,1,1,5,144.15,285.67
 2026-12-03,DPR,Illegal Tree Damage,18,12,1,8,10,26.91,183.27
 2026-12-03,DPR,Maintenance or Facility,48,17,3,3,8,266.37,362.2
@@ -363,18 +363,18 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-03,DSNY,Vendor Enforcement,90,90,90,90,90,0.37,0.54
 2026-12-03,EDC,Noise - Helicopter,18,0,0,0,0,,
 2026-12-03,HPD,Appliance,109,42,2,6,22,165.24,331.1
-2026-12-03,HPD,Door/Window,252,149,4,29,73,183.19,396.61
-2026-12-03,HPD,Electric,128,73,2,25,52,114.86,333.1
+2026-12-03,HPD,Door/Window,252,152,4,29,73,185.52,396.7
+2026-12-03,HPD,Electric,128,75,2,25,52,116.87,348.84
 2026-12-03,HPD,Elevator,11,8,0,2,8,118.31,157.59
-2026-12-03,HPD,Flooring/Stairs,110,53,2,13,32,138.71,332.06
-2026-12-03,HPD,General,204,86,5,18,54,135.09,343.53
+2026-12-03,HPD,Flooring/Stairs,110,55,2,13,32,140.72,344.92
+2026-12-03,HPD,General,204,91,5,18,54,135.78,355.51
 2026-12-03,HPD,Heat/Hot Water,1380,1230,40,446,1225,84.85,118.9
 2026-12-03,HPD,Outside Building,2,2,0,0,0,325.75,325.75
-2026-12-03,HPD,Paint/Plaster,293,163,4,42,102,134.52,308.41
-2026-12-03,HPD,Plumbing,283,164,7,57,120,115.08,318.77
-2026-12-03,HPD,Safety,70,48,2,7,35,122.35,337.94
-2026-12-03,HPD,Unsanitary Condition,513,258,3,39,129,173.12,356.69
-2026-12-03,HPD,Water Leak,177,91,2,19,50,160.89,328.96
+2026-12-03,HPD,Paint/Plaster,293,172,4,42,102,141.81,329.91
+2026-12-03,HPD,Plumbing,283,171,7,57,120,117.51,354.9
+2026-12-03,HPD,Safety,70,50,2,7,35,124.0,377.79
+2026-12-03,HPD,Unsanitary Condition,513,268,3,39,129,183.5,375.6
+2026-12-03,HPD,Water Leak,177,95,2,19,50,162.82,343.69
 2026-12-03,NYPD,Abandoned Vehicle,265,265,263,265,265,1.9,5.85
 2026-12-03,NYPD,Animal-Abuse,33,33,33,33,33,1.32,4.91
 2026-12-03,NYPD,Bike/Roller/Skate,8,8,8,8,8,1.68,3.32
@@ -405,19 +405,19 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-04,DCWP,Consumer Complaint,70,31,0,11,30,85.58,99.9
 2026-12-04,DEP,Air Quality,57,55,7,36,50,27.1,143.62
 2026-12-04,DEP,Green Infrastructure,1,1,0,0,1,148.15,148.15
-2026-12-04,DEP,Hazardous Material,9,5,5,5,5,2.11,4.94
+2026-12-04,DEP,Hazardous Material,9,8,8,8,8,1.7,4.2
 2026-12-04,DEP,Industrial Waste,3,3,3,3,3,1.7,13.94
 2026-12-04,DEP,Lead,40,40,7,7,40,92.83,140.55
 2026-12-04,DEP,Noise,218,213,37,79,177,78.66,183.5
-2026-12-04,DEP,Sewer Maintenance,76,67,41,48,65,3.88,128.22
+2026-12-04,DEP,Sewer Maintenance,76,68,41,48,66,4.4,128.2
 2026-12-04,DEP,Waste Water Treatment Plant,2,2,2,2,2,1.46,1.49
 2026-12-04,DEP,Water Conservation,11,11,9,10,11,4.83,69.84
-2026-12-04,DEP,Water Maintenance,188,167,117,130,154,7.32,126.53
+2026-12-04,DEP,Water Maintenance,188,168,116,129,153,7.35,138.44
 2026-12-04,DEP,Water Quality,7,6,0,2,4,91.41,313.76
 2026-12-04,DHS,Encampment,145,145,145,145,145,4.63,8.33
 2026-12-04,DHS,Homeless Person Assistance,127,127,112,120,125,7.88,35.62
-2026-12-04,DOB,Boilers,14,14,10,10,11,0.0,226.73
-2026-12-04,DOB,Building/Use,66,66,61,61,62,0.0,0.0
+2026-12-04,DOB,Boilers,14,14,9,9,10,0.0,276.12
+2026-12-04,DOB,Building/Use,66,66,60,60,61,0.0,0.0
 2026-12-04,DOB,Electrical,6,6,0,0,2,272.95,277.68
 2026-12-04,DOB,Elevator,53,53,34,48,52,0.0,63.16
 2026-12-04,DOB,Emergency Response Team (ERT),9,9,6,6,7,0.0,294.34
@@ -456,14 +456,14 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-04,DOT,Public Toilet,1,1,1,1,1,0.73,0.73
 2026-12-04,DOT,Sidewalk Condition,88,79,1,4,58,135.74,284.52
 2026-12-04,DOT,Street Condition,191,179,31,93,175,71.7,120.92
-2026-12-04,DOT,Street Light Condition,185,60,5,5,25,239.07,239.8
-2026-12-04,DOT,Street Sign - Damaged,22,17,3,6,12,116.99,246.45
+2026-12-04,DOT,Street Light Condition,185,62,5,5,25,239.12,239.86
+2026-12-04,DOT,Street Sign - Damaged,22,18,3,6,12,117.52,276.23
 2026-12-04,DOT,Street Sign - Dangling,10,9,0,0,4,238.77,327.21
-2026-12-04,DOT,Street Sign - Missing,8,5,1,1,5,110.56,116.96
+2026-12-04,DOT,Street Sign - Missing,8,6,1,1,5,113.26,275.09
 2026-12-04,DOT,Traffic Signal Condition,105,105,78,99,101,2.33,46.18
 2026-12-04,DPR,Animal in a Park,22,20,19,19,19,2.78,3.89
 2026-12-04,DPR,Damaged Tree,52,31,6,14,22,87.45,324.98
-2026-12-04,DPR,Dead/Dying Tree,19,8,0,1,7,119.05,143.42
+2026-12-04,DPR,Dead/Dying Tree,19,9,0,1,7,119.39,221.85
 2026-12-04,DPR,Illegal Tree Damage,15,8,2,7,8,63.7,81.69
 2026-12-04,DPR,Maintenance or Facility,49,24,3,6,16,107.18,337.57
 2026-12-04,DPR,New Tree Request,6,0,0,0,0,,
@@ -476,7 +476,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-04,DSNY,Commercial Disposal Complaint,6,6,5,6,6,0.43,15.58
 2026-12-04,DSNY,Dead Animal,43,43,14,39,43,25.92,36.36
 2026-12-04,DSNY,Derelict Vehicles,103,103,62,95,103,20.47,70.16
-2026-12-04,DSNY,Dirty Condition,195,193,42,131,185,31.76,120.09
+2026-12-04,DSNY,Dirty Condition,195,194,42,131,185,31.88,120.74
 2026-12-04,DSNY,Dumpster Complaint,5,5,3,4,5,23.27,69.18
 2026-12-04,DSNY,Graffiti,24,12,1,2,11,104.05,157.62
 2026-12-04,DSNY,Highway Condition,5,4,0,0,1,264.19,327.97
@@ -487,23 +487,23 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-04,DSNY,Lot Condition,9,0,0,0,0,,
 2026-12-04,DSNY,Missed Collection,230,230,46,167,221,29.04,96.24
 2026-12-04,DSNY,Obstruction,66,66,18,50,66,28.95,98.92
-2026-12-04,DSNY,Residential Disposal Complaint,35,33,4,19,28,70.31,194.33
+2026-12-04,DSNY,Residential Disposal Complaint,35,35,4,19,28,70.71,284.96
 2026-12-04,DSNY,Sanitation Worker or Vehicle Complaint,11,11,0,4,10,75.74,126.55
 2026-12-04,DSNY,Street Sweeping Complaint,46,46,11,25,42,29.79,158.84
 2026-12-04,DSNY,Vendor Enforcement,110,110,110,110,110,0.24,0.51
 2026-12-04,EDC,Noise - Helicopter,14,0,0,0,0,,
-2026-12-04,HPD,Appliance,92,24,1,3,11,185.29,330.4
-2026-12-04,HPD,Door/Window,186,88,0,5,41,184.06,330.08
-2026-12-04,HPD,Electric,134,59,1,10,41,115.31,309.35
+2026-12-04,HPD,Appliance,92,27,1,3,11,190.25,397.18
+2026-12-04,HPD,Door/Window,186,92,0,5,41,185.16,354.45
+2026-12-04,HPD,Electric,134,63,1,10,41,117.08,340.91
 2026-12-04,HPD,Elevator,6,2,0,0,2,116.07,117.27
-2026-12-04,HPD,Flooring/Stairs,101,41,1,4,21,166.03,328.28
-2026-12-04,HPD,General,160,46,0,2,24,161.62,388.53
+2026-12-04,HPD,Flooring/Stairs,101,44,1,4,21,184.31,335.02
+2026-12-04,HPD,General,160,50,0,2,24,185.17,409.1
 2026-12-04,HPD,Heat/Hot Water,1090,922,57,406,920,78.18,119.61
 2026-12-04,HPD,Outside Building,4,0,0,0,0,,
-2026-12-04,HPD,Paint/Plaster,241,139,2,23,86,137.93,325.49
-2026-12-04,HPD,Plumbing,237,109,3,26,71,138.23,302.89
+2026-12-04,HPD,Paint/Plaster,241,142,2,23,86,138.41,325.55
+2026-12-04,HPD,Plumbing,237,112,3,26,71,138.23,326.84
 2026-12-04,HPD,Safety,60,30,0,1,19,134.68,265.87
-2026-12-04,HPD,Unsanitary Condition,418,168,6,25,96,143.1,341.42
+2026-12-04,HPD,Unsanitary Condition,418,185,6,25,96,163.81,399.5
 2026-12-04,HPD,Water Leak,169,72,0,13,43,140.16,334.3
 2026-12-04,NYPD,Abandoned Vehicle,264,264,257,264,264,3.42,11.48
 2026-12-04,NYPD,Animal-Abuse,40,40,40,40,40,2.31,6.66
@@ -535,12 +535,12 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-04,TLC,Taxi Report,2,0,0,0,0,,
 2026-12-05,DCWP,Consumer Complaint,81,39,0,32,37,48.33,77.32
 2026-12-05,DEP,Air Quality,16,15,2,8,15,46.87,115.45
-2026-12-05,DEP,Green Infrastructure,1,0,0,0,0,,
+2026-12-05,DEP,Green Infrastructure,1,1,0,0,0,406.29,406.29
 2026-12-05,DEP,Hazardous Material,7,6,6,6,6,3.09,5.33
 2026-12-05,DEP,Industrial Waste,2,2,2,2,2,3.5,4.51
 2026-12-05,DEP,Lead,32,32,0,21,32,69.05,74.52
 2026-12-05,DEP,Noise,223,219,6,66,144,154.7,206.01
-2026-12-05,DEP,Sewer Maintenance,81,69,44,55,67,9.87,119.55
+2026-12-05,DEP,Sewer Maintenance,81,70,44,56,68,9.89,119.4
 2026-12-05,DEP,Waste Water Treatment Plant,1,1,1,1,1,1.19,1.19
 2026-12-05,DEP,Water Conservation,4,4,2,4,4,25.73,48.37
 2026-12-05,DEP,Water Maintenance,99,92,61,75,87,8.32,104.2
@@ -554,7 +554,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-05,DOB,Emergency Response Team (ERT),31,31,14,14,15,255.42,326.19
 2026-12-05,DOB,General Construction/Plumbing,53,53,24,42,53,31.29,90.7
 2026-12-05,DOB,Investigations and Discipline (IAD),2,2,0,1,1,120.04,184.41
-2026-12-05,DOB,Plumbing,6,6,3,3,5,49.73,166.77
+2026-12-05,DOB,Plumbing,6,6,2,2,4,114.36,298.89
 2026-12-05,DOB,Real Time Enforcement,9,9,1,9,9,37.43,62.56
 2026-12-05,DOB,Scaffold Safety,1,1,0,1,1,36.22,36.22
 2026-12-05,DOB,Special Projects Inspection Team (SPIT),7,7,6,6,7,0.0,48.25
@@ -571,7 +571,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-05,DOHMH,Mold,1,1,0,0,1,82.26,82.26
 2026-12-05,DOHMH,Non-Residential Heat,1,0,0,0,0,,
 2026-12-05,DOHMH,Pet Sale,2,1,0,0,1,74.74,74.74
-2026-12-05,DOHMH,Rodent,55,30,0,4,28,105.17,153.11
+2026-12-05,DOHMH,Rodent,55,32,0,4,28,105.2,281.04
 2026-12-05,DOHMH,Smoking or Vaping,20,1,0,0,1,148.61,148.61
 2026-12-05,DOHMH,Tobacco or Non-Tobacco Sale,2,0,0,0,0,,
 2026-12-05,DOHMH,Unleashed Dog,4,0,0,0,0,,
@@ -582,26 +582,26 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-05,DOT,Bus Stop Shelter Complaint,2,2,0,0,1,179.48,207.92
 2026-12-05,DOT,Bus Stop Shelter Placement,1,1,0,1,1,34.03,34.03
 2026-12-05,DOT,Citi Bike,1,1,0,0,1,94.98,94.98
-2026-12-05,DOT,Curb Condition,14,5,0,1,3,140.37,212.75
+2026-12-05,DOT,Curb Condition,14,6,0,1,3,175.18,309.44
 2026-12-05,DOT,Ferry Inquiry,6,6,0,6,6,44.31,57.54
 2026-12-05,DOT,Highway Condition,7,5,0,4,4,65.57,159.48
 2026-12-05,DOT,Outdoor Dining,10,8,0,0,0,257.51,290.5
 2026-12-05,DOT,Sidewalk Condition,43,40,0,11,29,114.16,245.29
 2026-12-05,DOT,Street Condition,117,112,20,76,109,50.26,119.97
-2026-12-05,DOT,Street Light Condition,78,26,0,6,19,138.35,239.46
+2026-12-05,DOT,Street Light Condition,78,28,0,6,19,140.73,239.68
 2026-12-05,DOT,Street Sign - Damaged,12,11,0,4,7,76.71,220.91
 2026-12-05,DOT,Street Sign - Dangling,10,10,0,0,7,121.76,262.71
 2026-12-05,DOT,Street Sign - Missing,1,1,0,0,0,214.93,214.93
-2026-12-05,DOT,Traffic Signal Condition,102,102,88,92,97,2.16,57.4
+2026-12-05,DOT,Traffic Signal Condition,102,102,87,91,96,2.16,70.79
 2026-12-05,DOT,Wayfinding,1,1,0,0,1,78.18,78.18
 2026-12-05,DPR,Animal in a Park,13,10,9,9,9,1.67,33.12
 2026-12-05,DPR,Damaged Tree,37,18,0,8,12,101.82,276.91
 2026-12-05,DPR,Dead/Dying Tree,15,7,0,0,6,95.08,174.29
 2026-12-05,DPR,Illegal Tree Damage,14,7,0,2,6,95.26,235.78
-2026-12-05,DPR,Maintenance or Facility,63,32,0,17,23,62.73,303.77
+2026-12-05,DPR,Maintenance or Facility,63,33,0,17,23,68.66,309.49
 2026-12-05,DPR,New Tree Request,1,0,0,0,0,,
 2026-12-05,DPR,Overgrown Tree/Branches,12,1,0,1,1,48.47,48.47
-2026-12-05,DPR,Root/Sewer/Sidewalk Condition,17,0,0,0,0,,
+2026-12-05,DPR,Root/Sewer/Sidewalk Condition,17,1,0,0,0,410.73,410.73
 2026-12-05,DPR,Violation of Park Rules,14,14,14,14,14,0.43,1.15
 2026-12-05,DPR,Wood Pile Remaining,2,1,0,0,0,209.1,209.1
 2026-12-05,DSNY,Abandoned Bike,4,4,0,1,2,168.88,242.65
@@ -625,18 +625,18 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-05,DSNY,Vendor Enforcement,109,109,109,109,109,0.35,0.54
 2026-12-05,EDC,Noise - Helicopter,5,0,0,0,0,,
 2026-12-05,HPD,Appliance,53,23,0,0,12,149.03,285.33
-2026-12-05,HPD,Door/Window,112,51,0,6,24,211.9,327.01
+2026-12-05,HPD,Door/Window,112,58,0,6,24,231.39,397.83
 2026-12-05,HPD,Electric,65,39,0,7,26,134.73,285.32
 2026-12-05,HPD,Elevator,7,7,0,0,5,142.22,188.38
-2026-12-05,HPD,Flooring/Stairs,65,31,0,3,14,207.38,289.17
-2026-12-05,HPD,General,91,31,0,4,17,148.99,283.46
+2026-12-05,HPD,Flooring/Stairs,65,33,0,3,14,207.42,346.59
+2026-12-05,HPD,General,91,34,0,4,17,168.5,343.68
 2026-12-05,HPD,Heat/Hot Water,727,633,22,298,633,75.38,112.63
 2026-12-05,HPD,Outside Building,4,2,0,0,1,202.25,261.18
-2026-12-05,HPD,Paint/Plaster,149,79,0,11,41,161.2,280.94
-2026-12-05,HPD,Plumbing,182,79,1,9,47,119.98,324.97
-2026-12-05,HPD,Safety,48,26,0,2,22,119.84,220.64
-2026-12-05,HPD,Unsanitary Condition,328,128,0,10,60,201.05,328.63
-2026-12-05,HPD,Water Leak,140,46,0,6,23,172.18,337.69
+2026-12-05,HPD,Paint/Plaster,149,84,0,11,41,182.51,341.42
+2026-12-05,HPD,Plumbing,182,88,1,9,47,139.93,366.86
+2026-12-05,HPD,Safety,48,29,0,2,22,130.92,365.45
+2026-12-05,HPD,Unsanitary Condition,328,136,0,10,60,210.28,349.2
+2026-12-05,HPD,Water Leak,140,52,0,6,23,186.56,389.32
 2026-12-05,NYPD,Abandoned Vehicle,203,203,203,203,203,1.8,7.45
 2026-12-05,NYPD,Animal-Abuse,31,31,30,31,31,2.19,13.59
 2026-12-05,NYPD,Bike/Roller/Skate,20,20,20,20,20,1.96,4.05
@@ -670,20 +670,20 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-06,DEP,Hazardous Material,4,2,1,2,2,25.61,36.5
 2026-12-06,DEP,Industrial Waste,3,3,3,3,3,22.9,23.23
 2026-12-06,DEP,Lead,51,50,2,12,50,90.81,96.31
-2026-12-06,DEP,Noise,145,123,23,57,91,95.72,171.61
-2026-12-06,DEP,Sewer Maintenance,50,44,34,40,44,2.47,53.21
+2026-12-06,DEP,Noise,145,123,22,56,90,97.94,171.85
+2026-12-06,DEP,Sewer Maintenance,50,45,34,40,45,2.52,73.88
 2026-12-06,DEP,Water Conservation,2,1,1,1,1,14.4,14.4
 2026-12-06,DEP,Water Maintenance,94,83,57,66,72,9.92,182.12
 2026-12-06,DEP,Water Quality,2,2,0,1,1,157.68,243.96
 2026-12-06,DHS,Encampment,95,95,95,95,95,4.29,9.08
 2026-12-06,DHS,Homeless Person Assistance,95,95,84,90,93,8.03,27.48
-2026-12-06,DOB,Boilers,17,17,8,8,14,72.09,215.6
+2026-12-06,DOB,Boilers,17,17,7,7,13,83.42,236.85
 2026-12-06,DOB,Building/Use,112,112,105,107,107,0.0,0.0
 2026-12-06,DOB,Electrical,1,1,0,0,0,221.53,221.53
 2026-12-06,DOB,Elevator,37,37,34,35,35,0.0,15.34
 2026-12-06,DOB,Emergency Response Team (ERT),15,15,5,5,7,191.53,326.36
 2026-12-06,DOB,General Construction/Plumbing,71,71,37,55,63,15.66,176.15
-2026-12-06,DOB,Plumbing,6,6,3,3,4,41.86,225.31
+2026-12-06,DOB,Plumbing,6,6,3,3,4,41.86,273.31
 2026-12-06,DOB,Real Time Enforcement,11,11,7,11,11,13.45,47.98
 2026-12-06,DOB,Special Projects Inspection Team (SPIT),10,10,7,7,7,1.86,184.29
 2026-12-06,DOHMH,Asbestos,1,1,0,1,1,55.25,55.25
@@ -697,13 +697,13 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-06,DOHMH,Indoor Sewage,2,0,0,0,0,,
 2026-12-06,DOHMH,Mobile Food Vendor,10,0,0,0,0,,
 2026-12-06,DOHMH,Non-Residential Heat,4,0,0,0,0,,
-2026-12-06,DOHMH,Rodent,61,30,0,14,25,82.86,266.74
+2026-12-06,DOHMH,Rodent,61,32,0,14,25,92.82,349.7
 2026-12-06,DOHMH,Smoking or Vaping,25,1,0,0,1,91.06,91.06
 2026-12-06,DOHMH,Tattooing,1,0,0,0,0,,
 2026-12-06,DOHMH,Tobacco or Non-Tobacco Sale,1,0,0,0,0,,
 2026-12-06,DOHMH,Unleashed Dog,1,0,0,0,0,,
 2026-12-06,DOHMH,Unsanitary Animal Facility,1,0,0,0,0,,
-2026-12-06,DOHMH,Unsanitary Animal Pvt Property,3,1,0,0,1,75.59,75.59
+2026-12-06,DOHMH,Unsanitary Animal Pvt Property,3,2,0,0,1,230.46,354.36
 2026-12-06,DOHMH,Unsanitary Pigeon Condition,3,1,0,1,1,58.61,58.61
 2026-12-06,DOT,Bench,1,1,0,1,1,40.75,40.75
 2026-12-06,DOT,Bike Rack,2,2,0,2,2,42.07,43.93
@@ -736,7 +736,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-06,DSNY,Commercial Disposal Complaint,5,5,3,4,5,0.42,81.41
 2026-12-06,DSNY,Dead Animal,26,26,5,22,26,39.15,85.31
 2026-12-06,DSNY,Derelict Vehicles,57,57,28,56,57,24.33,48.39
-2026-12-06,DSNY,Dirty Condition,160,159,39,127,153,43.91,94.05
+2026-12-06,DSNY,Dirty Condition,160,160,39,127,153,44.0,94.53
 2026-12-06,DSNY,Dumpster Complaint,8,8,0,5,8,66.19,81.41
 2026-12-06,DSNY,Graffiti,23,9,3,8,8,40.02,98.06
 2026-12-06,DSNY,Highway Condition,2,2,0,0,2,103.54,112.76
@@ -751,19 +751,19 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-06,DSNY,Street Sweeping Complaint,5,5,0,4,5,32.3,62.61
 2026-12-06,DSNY,Vendor Enforcement,36,36,36,36,36,0.38,0.54
 2026-12-06,EDC,Noise - Helicopter,4,0,0,0,0,,
-2026-12-06,HPD,Appliance,65,21,0,5,10,189.97,261.6
-2026-12-06,HPD,Door/Window,112,42,0,12,23,137.35,356.96
-2026-12-06,HPD,Electric,100,45,0,22,36,79.58,245.62
+2026-12-06,HPD,Appliance,65,24,0,5,10,190.01,365.34
+2026-12-06,HPD,Door/Window,112,43,0,12,23,138.3,357.01
+2026-12-06,HPD,Electric,100,52,0,22,36,87.98,370.08
 2026-12-06,HPD,Elevator,8,2,0,0,2,86.78,90.07
 2026-12-06,HPD,Flooring/Stairs,38,22,0,5,13,148.36,316.56
-2026-12-06,HPD,General,102,42,1,7,26,124.85,316.56
+2026-12-06,HPD,General,102,49,1,7,26,162.72,372.21
 2026-12-06,HPD,Heat/Hot Water,1622,1332,105,654,1332,73.21,96.07
 2026-12-06,HPD,Outside Building,4,0,0,0,0,,
-2026-12-06,HPD,Paint/Plaster,132,88,1,20,46,162.19,286.07
-2026-12-06,HPD,Plumbing,179,93,6,42,71,88.33,267.36
-2026-12-06,HPD,Safety,38,16,1,8,14,66.78,229.91
-2026-12-06,HPD,Unsanitary Condition,306,131,1,18,65,171.85,307.74
-2026-12-06,HPD,Water Leak,116,47,0,6,22,190.05,273.88
+2026-12-06,HPD,Paint/Plaster,132,89,1,20,46,162.72,298.96
+2026-12-06,HPD,Plumbing,179,102,6,42,71,88.76,343.88
+2026-12-06,HPD,Safety,38,19,1,8,14,95.74,370.08
+2026-12-06,HPD,Unsanitary Condition,306,140,1,18,65,195.73,351.89
+2026-12-06,HPD,Water Leak,116,50,0,6,22,208.04,297.15
 2026-12-06,NYPD,Abandoned Vehicle,180,180,180,180,180,1.68,7.19
 2026-12-06,NYPD,Animal-Abuse,28,28,28,28,28,2.09,8.27
 2026-12-06,NYPD,Bike/Roller/Skate,5,5,5,5,5,0.36,1.37
@@ -798,9 +798,9 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-07,DEP,Industrial Waste,6,6,6,6,6,9.14,15.78
 2026-12-07,DEP,Lead,76,76,4,44,76,70.77,76.09
 2026-12-07,DEP,Noise,205,193,77,155,177,26.42,98.56
-2026-12-07,DEP,Sewer Maintenance,185,170,108,158,168,21.18,53.4
+2026-12-07,DEP,Sewer Maintenance,185,171,109,159,169,21.16,52.23
 2026-12-07,DEP,Water Conservation,10,10,9,9,10,3.08,15.01
-2026-12-07,DEP,Water Maintenance,190,162,134,145,154,6.16,80.77
+2026-12-07,DEP,Water Maintenance,190,165,133,144,155,6.76,119.24
 2026-12-07,DEP,Water Quality,3,3,2,2,2,15.7,194.6
 2026-12-07,DHS,Encampment,167,167,167,167,167,4.3,7.43
 2026-12-07,DHS,Homeless Person Assistance,130,130,116,128,129,7.0,26.92
@@ -813,7 +813,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-07,DOB,General Construction/Plumbing,172,172,119,150,159,5.69,143.09
 2026-12-07,DOB,Plumbing,18,18,9,13,15,21.51,222.91
 2026-12-07,DOB,Real Time Enforcement,9,9,9,9,9,12.35,22.98
-2026-12-07,DOB,Special Projects Inspection Team (SPIT),12,12,10,11,11,0.0,25.77
+2026-12-07,DOB,Special Projects Inspection Team (SPIT),12,12,9,10,10,0.0,179.83
 2026-12-07,DOHMH,Asbestos,2,2,0,2,2,48.56,52.05
 2026-12-07,DOHMH,Construction Lead Dust,6,0,0,0,0,,
 2026-12-07,DOHMH,Day Care,2,2,0,2,2,24.09,24.15
@@ -826,7 +826,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-07,DOHMH,Mold,2,1,0,1,1,52.63,52.63
 2026-12-07,DOHMH,Non-Residential Heat,3,0,0,0,0,,
 2026-12-07,DOHMH,Pet Sale,1,0,0,0,0,,
-2026-12-07,DOHMH,Rodent,98,53,0,34,44,58.84,239.54
+2026-12-07,DOHMH,Rodent,98,55,0,34,44,60.24,246.89
 2026-12-07,DOHMH,Smoking or Vaping,33,4,0,1,1,225.87,225.98
 2026-12-07,DOHMH,Unleashed Dog,6,0,0,0,0,,
 2026-12-07,DOHMH,Unsanitary Animal Pvt Property,13,3,0,2,2,49.44,209.15
@@ -836,15 +836,15 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-07,DOT,Broken Parking Meter,13,13,0,11,13,48.8,78.86
 2026-12-07,DOT,Bus Stop Shelter Complaint,4,4,1,1,4,94.1,144.16
 2026-12-07,DOT,Bus Stop Shelter Placement,1,1,1,1,1,17.01,17.01
-2026-12-07,DOT,Curb Condition,38,30,0,2,19,96.48,241.13
+2026-12-07,DOT,Curb Condition,38,31,0,2,19,96.7,241.13
 2026-12-07,DOT,E-Scooter,1,1,1,1,1,23.41,23.41
 2026-12-07,DOT,Ferry Complaint,1,1,1,1,1,19.55,19.55
 2026-12-07,DOT,Ferry Inquiry,2,2,2,2,2,13.57,14.72
 2026-12-07,DOT,Highway Condition,20,15,8,14,14,23.79,60.77
 2026-12-07,DOT,Outdoor Dining,6,5,0,1,4,164.85,194.91
-2026-12-07,DOT,Sidewalk Condition,91,80,5,21,33,193.81,267.57
-2026-12-07,DOT,Street Condition,295,284,179,251,267,21.68,87.32
-2026-12-07,DOT,Street Light Condition,243,65,5,13,31,176.8,239.26
+2026-12-07,DOT,Sidewalk Condition,91,82,5,21,33,197.85,269.63
+2026-12-07,DOT,Street Condition,295,286,179,251,267,21.71,89.97
+2026-12-07,DOT,Street Light Condition,243,68,5,13,32,179.16,239.34
 2026-12-07,DOT,Street Sign - Damaged,23,20,3,7,11,126.09,191.69
 2026-12-07,DOT,Street Sign - Dangling,40,39,3,9,24,96.06,208.57
 2026-12-07,DOT,Street Sign - Missing,13,11,3,6,8,70.62,189.42
@@ -852,10 +852,10 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-07,DPR,Animal in a Park,8,7,6,6,6,2.33,88.86
 2026-12-07,DPR,Damaged Tree,337,244,156,216,229,20.25,92.75
 2026-12-07,DPR,Dead/Dying Tree,44,12,4,8,9,67.6,239.61
-2026-12-07,DPR,Illegal Tree Damage,31,11,1,4,9,94.82,188.79
+2026-12-07,DPR,Illegal Tree Damage,31,12,1,4,9,94.84,231.33
 2026-12-07,DPR,Maintenance or Facility,54,25,3,5,12,170.02,267.03
 2026-12-07,DPR,New Tree Request,2,0,0,0,0,,
-2026-12-07,DPR,Overgrown Tree/Branches,67,9,1,5,7,70.4,188.62
+2026-12-07,DPR,Overgrown Tree/Branches,67,10,1,5,7,77.18,208.26
 2026-12-07,DPR,Root/Sewer/Sidewalk Condition,47,0,0,0,0,,
 2026-12-07,DPR,Uprooted Stump,2,0,0,0,0,,
 2026-12-07,DPR,Violation of Park Rules,1,1,1,1,1,0.43,0.43
@@ -869,31 +869,31 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-07,DSNY,Dumpster Complaint,7,7,1,7,7,33.3,58.68
 2026-12-07,DSNY,Graffiti,52,24,11,17,23,49.03,157.04
 2026-12-07,DSNY,Highway Condition,1,1,0,0,0,213.08,213.08
-2026-12-07,DSNY,Illegal Dumping,136,135,25,109,128,47.59,105.6
+2026-12-07,DSNY,Illegal Dumping,136,136,25,109,128,47.62,109.15
 2026-12-07,DSNY,Illegal Posting,17,17,5,14,17,25.05,81.56
 2026-12-07,DSNY,Litter Basket Complaint,2,2,0,2,2,43.86,51.89
 2026-12-07,DSNY,Litter Basket Request,13,13,1,13,13,44.23,69.46
 2026-12-07,DSNY,Lot Condition,3,0,0,0,0,,
 2026-12-07,DSNY,Missed Collection,72,72,17,62,71,35.18,76.98
 2026-12-07,DSNY,Obstruction,50,49,18,45,48,41.09,66.93
-2026-12-07,DSNY,Residential Disposal Complaint,48,45,15,39,41,30.99,95.63
-2026-12-07,DSNY,Sanitation Worker or Vehicle Complaint,4,3,1,1,3,73.16,89.18
+2026-12-07,DSNY,Residential Disposal Complaint,48,46,15,39,41,31.03,156.9
+2026-12-07,DSNY,Sanitation Worker or Vehicle Complaint,4,4,1,1,3,83.17,276.86
 2026-12-07,DSNY,Street Sweeping Complaint,44,44,8,23,41,52.87,122.22
 2026-12-07,DSNY,Vendor Enforcement,75,75,75,75,75,0.37,0.55
 2026-12-07,EDC,Noise - Helicopter,1,0,0,0,0,,
-2026-12-07,HPD,Appliance,114,27,0,7,12,192.89,290.75
-2026-12-07,HPD,Door/Window,269,82,4,28,37,204.22,297.5
-2026-12-07,HPD,Electric,150,72,2,23,39,133.8,282.18
+2026-12-07,HPD,Appliance,114,34,0,7,12,229.44,354.4
+2026-12-07,HPD,Door/Window,269,91,4,28,37,209.54,333.07
+2026-12-07,HPD,Electric,150,75,2,23,39,135.3,292.26
 2026-12-07,HPD,Elevator,4,1,1,1,1,6.1,6.1
-2026-12-07,HPD,Flooring/Stairs,129,57,1,12,29,166.77,302.31
-2026-12-07,HPD,General,211,60,1,14,24,207.02,304.23
+2026-12-07,HPD,Flooring/Stairs,129,62,1,12,29,195.06,307.26
+2026-12-07,HPD,General,211,65,1,14,24,210.18,315.34
 2026-12-07,HPD,Heat/Hot Water,1298,1008,40,685,1008,62.57,90.17
 2026-12-07,HPD,Outside Building,6,2,0,0,0,320.32,320.32
-2026-12-07,HPD,Paint/Plaster,335,168,3,67,101,125.22,283.85
-2026-12-07,HPD,Plumbing,358,142,4,52,95,103.76,280.05
+2026-12-07,HPD,Paint/Plaster,335,180,3,67,101,153.93,307.31
+2026-12-07,HPD,Plumbing,358,156,4,52,95,114.46,307.53
 2026-12-07,HPD,Safety,75,33,0,13,25,90.33,212.55
-2026-12-07,HPD,Unsanitary Condition,626,199,6,46,79,197.52,297.53
-2026-12-07,HPD,Water Leak,287,89,2,27,45,166.77,280.07
+2026-12-07,HPD,Unsanitary Condition,626,224,6,46,79,205.95,344.92
+2026-12-07,HPD,Water Leak,287,94,2,27,45,187.35,303.91
 2026-12-07,NYPD,Abandoned Vehicle,263,263,262,263,263,1.41,7.28
 2026-12-07,NYPD,Animal-Abuse,41,41,41,41,41,1.96,6.81
 2026-12-07,NYPD,Bike/Roller/Skate,8,8,8,8,8,1.22,4.34
@@ -924,14 +924,14 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-07,TLC,Taxi Compliment,2,0,0,0,0,,
 2026-12-08,DCWP,Consumer Complaint,87,24,16,24,24,21.84,31.15
 2026-12-08,DEP,Air Quality,46,44,26,31,39,20.86,168.59
-2026-12-08,DEP,Green Infrastructure,2,1,0,0,0,240.1,240.1
+2026-12-08,DEP,Green Infrastructure,2,2,0,0,0,290.12,330.13
 2026-12-08,DEP,Hazardous Material,4,3,3,3,3,1.45,3.34
 2026-12-08,DEP,Industrial Waste,2,2,2,2,2,11.61,17.41
 2026-12-08,DEP,Lead,67,67,9,67,67,50.79,63.21
-2026-12-08,DEP,Noise,241,223,81,153,203,45.39,164.77
+2026-12-08,DEP,Noise,241,224,81,152,202,46.66,167.24
 2026-12-08,DEP,Sewer Maintenance,95,81,56,73,80,6.46,68.99
 2026-12-08,DEP,Water Conservation,9,9,7,7,9,21.16,132.64
-2026-12-08,DEP,Water Maintenance,129,118,105,111,114,3.96,24.54
+2026-12-08,DEP,Water Maintenance,129,119,104,110,113,4.15,38.85
 2026-12-08,DEP,Water Quality,5,5,2,2,3,77.24,216.78
 2026-12-08,DHS,Encampment,151,151,151,151,151,5.89,9.03
 2026-12-08,DHS,Homeless Person Assistance,137,135,104,124,129,4.87,48.98
@@ -959,25 +959,25 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-08,DOHMH,Mobile Food Vendor,8,0,0,0,0,,
 2026-12-08,DOHMH,Mold,1,1,0,1,1,50.35,50.35
 2026-12-08,DOHMH,Non-Residential Heat,5,0,0,0,0,,
-2026-12-08,DOHMH,Rodent,81,31,0,15,19,78.71,237.91
+2026-12-08,DOHMH,Rodent,81,33,0,15,19,78.74,248.4
 2026-12-08,DOHMH,Smoking or Vaping,28,0,0,0,0,,
 2026-12-08,DOHMH,Tattooing,1,0,0,0,0,,
 2026-12-08,DOHMH,Unleashed Dog,5,0,0,0,0,,
-2026-12-08,DOHMH,Unsanitary Animal Pvt Property,9,1,0,1,1,48.72,48.72
+2026-12-08,DOHMH,Unsanitary Animal Pvt Property,9,2,0,1,1,193.08,308.57
 2026-12-08,DOHMH,Unsanitary Pigeon Condition,7,1,0,1,1,60.28,60.28
 2026-12-08,DOT,Bike Rack,4,2,1,1,2,75.0,134.88
 2026-12-08,DOT,Bridge Condition,2,1,0,1,1,42.77,42.77
 2026-12-08,DOT,Broken Parking Meter,12,12,0,12,12,65.67,67.85
 2026-12-08,DOT,Bus Stop Shelter Complaint,3,3,0,1,3,72.96,73.01
 2026-12-08,DOT,Bus Stop Shelter Placement,1,1,1,1,1,1.47,1.47
-2026-12-08,DOT,Curb Condition,32,16,0,0,3,172.08,214.92
+2026-12-08,DOT,Curb Condition,32,23,0,0,3,172.24,334.18
 2026-12-08,DOT,E-Scooter,2,2,2,2,2,6.04,9.63
 2026-12-08,DOT,Ferry Inquiry,1,1,0,0,1,140.13,140.13
 2026-12-08,DOT,Highway Condition,9,8,3,4,5,64.64,310.81
 2026-12-08,DOT,Outdoor Dining,3,2,0,0,2,141.16,141.19
 2026-12-08,DOT,Sidewalk Condition,80,74,10,34,40,163.85,244.05
-2026-12-08,DOT,Street Condition,355,339,215,294,316,22.24,77.01
-2026-12-08,DOT,Street Light Condition,212,68,7,24,26,191.41,239.2
+2026-12-08,DOT,Street Condition,355,340,215,294,316,22.24,77.04
+2026-12-08,DOT,Street Light Condition,212,76,7,24,26,191.68,272.98
 2026-12-08,DOT,Street Sign - Damaged,26,24,6,14,20,65.83,209.75
 2026-12-08,DOT,Street Sign - Dangling,20,20,3,11,13,71.4,224.58
 2026-12-08,DOT,Street Sign - Missing,10,4,0,2,2,150.3,238.25
@@ -1007,24 +1007,24 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-08,DSNY,Litter Basket Request,10,10,4,9,9,35.84,75.25
 2026-12-08,DSNY,Lot Condition,2,0,0,0,0,,
 2026-12-08,DSNY,Missed Collection,181,181,35,157,177,30.84,79.2
-2026-12-08,DSNY,Obstruction,45,43,14,35,40,43.96,96.9
+2026-12-08,DSNY,Obstruction,45,44,14,35,40,43.98,132.45
 2026-12-08,DSNY,Residential Disposal Complaint,28,25,12,22,24,24.7,80.66
 2026-12-08,DSNY,Sanitation Worker or Vehicle Complaint,15,14,0,3,13,142.06,162.31
 2026-12-08,DSNY,Vendor Enforcement,54,54,54,54,54,0.3,0.51
 2026-12-08,EDC,Noise - Helicopter,17,0,0,0,0,,
-2026-12-08,HPD,Appliance,102,27,0,8,13,185.22,252.45
-2026-12-08,HPD,Door/Window,209,75,0,23,51,124.29,229.06
-2026-12-08,HPD,Electric,169,76,0,29,49,123.24,212.33
+2026-12-08,HPD,Appliance,102,31,0,8,13,185.82,320.68
+2026-12-08,HPD,Door/Window,209,83,0,23,51,141.62,306.8
+2026-12-08,HPD,Electric,169,82,0,29,49,140.9,259.99
 2026-12-08,HPD,Elevator,5,3,0,2,3,55.47,137.38
-2026-12-08,HPD,Flooring/Stairs,140,51,1,16,29,124.29,247.16
-2026-12-08,HPD,General,218,73,0,15,40,158.82,262.49
+2026-12-08,HPD,Flooring/Stairs,140,52,1,16,29,126.63,252.49
+2026-12-08,HPD,General,218,77,0,15,40,159.45,279.06
 2026-12-08,HPD,Heat/Hot Water,1858,1511,78,977,1510,62.73,95.93
-2026-12-08,HPD,Outside Building,4,1,0,0,0,186.91,186.91
-2026-12-08,HPD,Paint/Plaster,328,161,8,56,112,118.41,232.47
-2026-12-08,HPD,Plumbing,330,137,1,54,90,112.81,254.13
-2026-12-08,HPD,Safety,59,17,0,8,10,113.47,297.82
-2026-12-08,HPD,Unsanitary Condition,609,203,7,56,108,161.99,283.5
-2026-12-08,HPD,Water Leak,183,65,3,19,38,119.13,282.43
+2026-12-08,HPD,Outside Building,4,2,0,0,0,256.32,311.85
+2026-12-08,HPD,Paint/Plaster,328,167,8,56,112,119.13,249.53
+2026-12-08,HPD,Plumbing,330,150,1,54,90,120.52,306.62
+2026-12-08,HPD,Safety,59,20,0,8,10,179.77,326.56
+2026-12-08,HPD,Unsanitary Condition,609,225,7,56,108,168.18,308.99
+2026-12-08,HPD,Water Leak,183,69,3,19,38,141.34,287.63
 2026-12-08,NYPD,Abandoned Vehicle,225,225,223,225,225,1.51,5.38
 2026-12-08,NYPD,Animal-Abuse,37,37,36,37,37,5.21,9.46
 2026-12-08,NYPD,Bike/Roller/Skate,2,2,2,2,2,0.31,0.36
@@ -1052,15 +1052,15 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-08,TLC,Taxi Compliment,4,0,0,0,0,,
 2026-12-08,TLC,Taxi Report,2,0,0,0,0,,
 2026-12-09,DCWP,Consumer Complaint,87,36,13,34,36,27.36,46.36
-2026-12-09,DEP,Air Quality,59,55,22,50,51,32.48,48.08
+2026-12-09,DEP,Air Quality,59,56,22,50,51,32.48,82.7
 2026-12-09,DEP,Green Infrastructure,2,1,0,0,0,216.83,216.83
 2026-12-09,DEP,Hazardous Material,9,3,3,3,3,0.86,1.04
 2026-12-09,DEP,Industrial Waste,3,3,3,3,3,6.73,13.91
 2026-12-09,DEP,Lead,46,45,3,44,45,46.85,52.48
-2026-12-09,DEP,Noise,243,231,60,176,215,39.1,148.94
+2026-12-09,DEP,Noise,243,231,60,174,212,39.1,164.83
 2026-12-09,DEP,Sewer Maintenance,83,77,50,70,75,5.78,52.91
 2026-12-09,DEP,Water Conservation,10,8,7,7,8,6.31,49.77
-2026-12-09,DEP,Water Maintenance,156,126,97,110,123,6.92,112.05
+2026-12-09,DEP,Water Maintenance,156,126,97,108,120,6.92,128.18
 2026-12-09,DEP,Water Quality,6,6,3,5,5,34.4,118.4
 2026-12-09,DHS,Encampment,147,147,147,147,147,6.03,9.49
 2026-12-09,DHS,Homeless Person Assistance,113,110,92,101,108,6.07,43.44
@@ -1089,10 +1089,10 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-09,DOHMH,Mobile Food Vendor,15,0,0,0,0,,
 2026-12-09,DOHMH,Mold,3,1,0,1,1,54.01,54.01
 2026-12-09,DOHMH,Non-Residential Heat,4,0,0,0,0,,
-2026-12-09,DOHMH,Rodent,90,22,0,14,15,61.47,217.12
+2026-12-09,DOHMH,Rodent,90,23,0,14,15,61.49,219.35
 2026-12-09,DOHMH,Smoking or Vaping,21,0,0,0,0,,
 2026-12-09,DOHMH,Unleashed Dog,7,1,0,1,1,49.54,49.54
-2026-12-09,DOHMH,Unsanitary Animal Pvt Property,6,1,0,0,0,287.89,287.89
+2026-12-09,DOHMH,Unsanitary Animal Pvt Property,6,2,0,0,0,301.73,312.8
 2026-12-09,DOHMH,Unsanitary Pigeon Condition,2,1,0,1,1,34.45,34.45
 2026-12-09,DOT,Bench,1,0,0,0,0,,
 2026-12-09,DOT,Bike Rack,1,0,0,0,0,,
@@ -1100,23 +1100,23 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-09,DOT,Bus Stop Shelter Complaint,5,5,2,4,5,43.1,86.94
 2026-12-09,DOT,Bus Stop Shelter Placement,4,4,3,3,4,8.62,81.32
 2026-12-09,DOT,Citi Bike,1,1,0,0,1,133.06,133.06
-2026-12-09,DOT,Curb Condition,36,19,0,1,5,196.72,197.64
+2026-12-09,DOT,Curb Condition,36,23,0,1,5,196.86,307.71
 2026-12-09,DOT,Ferry Inquiry,2,2,0,0,2,114.31,115.81
 2026-12-09,DOT,Highway Condition,8,8,3,7,8,32.16,80.21
 2026-12-09,DOT,Outdoor Dining,6,2,0,0,2,138.92,159.55
 2026-12-09,DOT,Public Toilet,1,1,1,1,1,16.96,16.96
-2026-12-09,DOT,Sidewalk Condition,94,84,15,22,48,162.86,208.14
+2026-12-09,DOT,Sidewalk Condition,94,85,15,22,48,163.18,213.39
 2026-12-09,DOT,Street Condition,327,314,183,273,300,22.56,146.53
-2026-12-09,DOT,Street Light Condition,255,49,8,11,19,187.48,239.85
+2026-12-09,DOT,Street Light Condition,255,52,8,11,19,187.53,239.87
 2026-12-09,DOT,Street Sign - Damaged,20,17,2,10,14,51.64,198.02
 2026-12-09,DOT,Street Sign - Dangling,21,18,0,7,11,118.52,295.35
 2026-12-09,DOT,Street Sign - Missing,8,4,1,3,4,40.05,94.38
-2026-12-09,DOT,Traffic Signal Condition,132,131,108,122,129,2.18,41.8
+2026-12-09,DOT,Traffic Signal Condition,132,132,106,120,127,2.22,56.26
 2026-12-09,DPR,Animal in a Park,16,15,14,14,15,2.82,6.77
 2026-12-09,DPR,Damaged Tree,64,40,12,22,28,50.12,219.3
 2026-12-09,DPR,Dead/Dying Tree,24,9,3,3,7,143.39,185.3
 2026-12-09,DPR,Illegal Tree Damage,11,2,1,2,2,26.42,45.6
-2026-12-09,DPR,Maintenance or Facility,69,31,10,15,19,140.12,229.64
+2026-12-09,DPR,Maintenance or Facility,69,34,10,15,19,145.47,293.6
 2026-12-09,DPR,New Tree Request,3,0,0,0,0,,
 2026-12-09,DPR,Overgrown Tree/Branches,38,5,2,3,3,26.06,254.87
 2026-12-09,DPR,Root/Sewer/Sidewalk Condition,34,0,0,0,0,,
@@ -1144,19 +1144,19 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-09,DSNY,Street Sweeping Complaint,30,30,3,13,27,74.01,166.39
 2026-12-09,DSNY,Vendor Enforcement,70,70,70,70,70,0.35,0.53
 2026-12-09,EDC,Noise - Helicopter,10,0,0,0,0,,
-2026-12-09,HPD,Appliance,104,31,0,12,26,88.25,251.18
-2026-12-09,HPD,Door/Window,198,69,0,18,46,141.92,273.09
-2026-12-09,HPD,Electric,157,83,1,38,74,88.68,178.73
+2026-12-09,HPD,Appliance,104,33,0,12,26,90.48,274.08
+2026-12-09,HPD,Door/Window,198,74,0,18,46,157.96,277.07
+2026-12-09,HPD,Electric,157,88,1,38,74,91.37,250.64
 2026-12-09,HPD,Elevator,10,4,0,0,4,122.29,152.11
-2026-12-09,HPD,Flooring/Stairs,110,55,1,21,45,113.61,199.28
-2026-12-09,HPD,General,165,57,0,13,44,135.49,250.96
+2026-12-09,HPD,Flooring/Stairs,110,59,1,21,45,119.1,276.44
+2026-12-09,HPD,General,165,60,0,13,44,144.8,272.82
 2026-12-09,HPD,Heat/Hot Water,1669,1377,88,885,1375,62.32,111.51
 2026-12-09,HPD,Outside Building,2,1,0,1,1,64.34,64.34
-2026-12-09,HPD,Paint/Plaster,270,155,1,51,110,115.18,235.09
-2026-12-09,HPD,Plumbing,282,127,4,51,89,106.53,256.21
+2026-12-09,HPD,Paint/Plaster,270,159,1,51,110,116.85,254.42
+2026-12-09,HPD,Plumbing,282,129,4,51,89,110.74,262.87
 2026-12-09,HPD,Safety,56,25,0,14,22,69.65,160.87
-2026-12-09,HPD,Unsanitary Condition,536,205,1,53,133,135.4,260.03
-2026-12-09,HPD,Water Leak,175,75,1,19,52,132.02,236.14
+2026-12-09,HPD,Unsanitary Condition,536,214,1,53,133,135.41,275.71
+2026-12-09,HPD,Water Leak,175,76,1,19,52,133.78,247.97
 2026-12-09,NYPD,Abandoned Vehicle,260,260,260,260,260,1.5,5.41
 2026-12-09,NYPD,Animal-Abuse,62,62,62,62,62,3.1,7.49
 2026-12-09,NYPD,Bike/Roller/Skate,8,8,8,8,8,3.86,6.88
@@ -1183,27 +1183,27 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-09,TLC,Lost Property,26,26,11,18,26,37.02,142.12
 2026-12-09,TLC,Taxi Complaint,23,0,0,0,0,,
 2026-12-09,TLC,Taxi Report,1,0,0,0,0,,
-2026-12-10,DCWP,Consumer Complaint,64,20,8,18,20,25.07,40.46
+2026-12-10,DCWP,Consumer Complaint,64,21,8,18,20,25.41,105.59
 2026-12-10,DEP,Air Quality,34,30,20,25,29,11.89,99.73
 2026-12-10,DEP,Dry Weather Discharge,1,0,0,0,0,,
-2026-12-10,DEP,Green Infrastructure,3,1,0,0,1,119.37,119.37
+2026-12-10,DEP,Green Infrastructure,3,2,0,0,1,204.55,272.7
 2026-12-10,DEP,Hazardous Material,7,4,4,4,4,0.98,2.46
 2026-12-10,DEP,Industrial Waste,2,2,2,2,2,8.62,14.32
 2026-12-10,DEP,Lead,40,38,16,36,38,24.92,34.0
-2026-12-10,DEP,Noise,260,251,115,175,241,25.92,139.27
-2026-12-10,DEP,Sewer Maintenance,69,60,46,52,60,3.43,90.18
+2026-12-10,DEP,Noise,260,252,115,175,241,26.01,139.84
+2026-12-10,DEP,Sewer Maintenance,69,62,45,52,60,3.54,96.85
 2026-12-10,DEP,Water Conservation,5,5,1,2,5,92.86,95.69
-2026-12-10,DEP,Water Maintenance,140,116,90,102,114,7.89,87.13
+2026-12-10,DEP,Water Maintenance,140,117,89,100,114,8.3,90.56
 2026-12-10,DEP,Water Quality,6,5,1,1,5,96.39,114.91
 2026-12-10,DHS,Encampment,149,149,148,149,149,8.55,16.83
-2026-12-10,DHS,Homeless Person Assistance,136,131,112,119,128,6.74,40.9
+2026-12-10,DHS,Homeless Person Assistance,136,132,112,119,128,6.76,50.05
 2026-12-10,DOB,BEST/Site Safety,3,3,2,3,3,15.43,46.6
-2026-12-10,DOB,Boilers,19,19,15,15,17,0.0,152.28
-2026-12-10,DOB,Building/Use,138,138,131,131,136,0.0,0.0
+2026-12-10,DOB,Boilers,19,19,14,14,16,0.0,182.93
+2026-12-10,DOB,Building/Use,138,138,130,130,135,0.0,0.0
 2026-12-10,DOB,Electrical,10,10,1,1,9,117.54,161.77
 2026-12-10,DOB,Elevator,55,55,51,51,54,0.0,19.73
-2026-12-10,DOB,Emergency Response Team (ERT),2,2,2,2,2,0.0,0.0
-2026-12-10,DOB,General Construction/Plumbing,135,135,96,101,130,7.96,129.17
+2026-12-10,DOB,Emergency Response Team (ERT),2,2,1,1,1,142.96,257.33
+2026-12-10,DOB,General Construction/Plumbing,135,135,96,100,129,7.96,129.74
 2026-12-10,DOB,Investigations and Discipline (IAD),3,3,1,1,3,83.57,87.26
 2026-12-10,DOB,Plumbing,12,12,7,7,10,7.05,167.51
 2026-12-10,DOB,Real Time Enforcement,23,23,22,22,23,0.0,14.35
@@ -1221,11 +1221,11 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-10,DOHMH,Mold,1,1,0,1,1,32.93,32.93
 2026-12-10,DOHMH,Non-Residential Heat,3,0,0,0,0,,
 2026-12-10,DOHMH,Pet Sale,1,0,0,0,0,,
-2026-12-10,DOHMH,Rodent,85,21,0,4,8,170.46,205.76
+2026-12-10,DOHMH,Rodent,85,27,0,4,8,176.59,295.16
 2026-12-10,DOHMH,Smoking or Vaping,27,1,0,0,0,281.08,281.08
 2026-12-10,DOHMH,Tobacco or Non-Tobacco Sale,1,0,0,0,0,,
 2026-12-10,DOHMH,Unleashed Dog,5,2,0,2,2,33.63,33.75
-2026-12-10,DOHMH,Unsanitary Animal Pvt Property,10,2,0,0,0,200.02,201.45
+2026-12-10,DOHMH,Unsanitary Animal Pvt Property,10,3,0,0,0,201.81,276.25
 2026-12-10,DOHMH,Unsanitary Pigeon Condition,3,2,0,0,1,173.99,188.67
 2026-12-10,DOT,Bike Rack,2,1,1,1,1,0.65,0.65
 2026-12-10,DOT,Bridge Condition,2,1,1,1,1,2.12,2.12
@@ -1233,22 +1233,22 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-10,DOT,Bus Stop Shelter Complaint,7,7,1,5,7,26.95,97.17
 2026-12-10,DOT,Bus Stop Shelter Placement,2,2,2,2,2,5.05,7.97
 2026-12-10,DOT,Citi Bike,1,1,0,0,1,94.45,94.45
-2026-12-10,DOT,Curb Condition,29,17,0,0,14,146.44,181.64
+2026-12-10,DOT,Curb Condition,29,19,0,0,14,146.49,213.86
 2026-12-10,DOT,DEP Street Condition,1,1,0,0,1,144.5,144.5
 2026-12-10,DOT,E-Scooter,1,1,1,1,1,1.14,1.14
 2026-12-10,DOT,Ferry Inquiry,1,1,0,0,1,114.15,114.15
 2026-12-10,DOT,Highway Condition,12,10,2,5,10,66.31,98.66
 2026-12-10,DOT,Outdoor Dining,3,2,0,0,2,95.86,95.96
-2026-12-10,DOT,Sidewalk Condition,96,77,9,12,65,142.23,189.25
-2026-12-10,DOT,Street Condition,280,261,153,221,250,22.96,137.84
-2026-12-10,DOT,Street Light Condition,173,28,3,3,23,122.07,239.22
-2026-12-10,DOT,Street Sign - Damaged,23,15,4,7,12,90.63,176.56
+2026-12-10,DOT,Sidewalk Condition,96,84,9,12,65,145.07,242.03
+2026-12-10,DOT,Street Condition,280,262,153,221,250,22.98,140.89
+2026-12-10,DOT,Street Light Condition,173,33,3,4,24,132.08,249.29
+2026-12-10,DOT,Street Sign - Damaged,23,17,4,7,12,98.84,266.68
 2026-12-10,DOT,Street Sign - Dangling,20,18,4,6,14,110.7,213.09
 2026-12-10,DOT,Street Sign - Missing,15,7,3,3,5,82.54,190.91
-2026-12-10,DOT,Traffic Signal Condition,124,124,109,117,121,1.78,26.17
+2026-12-10,DOT,Traffic Signal Condition,124,124,107,115,119,1.83,39.29
 2026-12-10,DPR,Animal in a Park,30,28,24,25,28,2.74,49.08
-2026-12-10,DPR,Damaged Tree,32,14,4,6,11,99.81,187.06
-2026-12-10,DPR,Dead/Dying Tree,17,9,1,1,7,164.56,192.46
+2026-12-10,DPR,Damaged Tree,32,15,4,6,11,112.24,193.61
+2026-12-10,DPR,Dead/Dying Tree,17,10,1,1,7,164.62,265.33
 2026-12-10,DPR,Illegal Tree Damage,11,3,1,1,2,119.73,240.24
 2026-12-10,DPR,Maintenance or Facility,37,10,4,5,8,57.71,197.28
 2026-12-10,DPR,New Tree Request,2,0,0,0,0,,
@@ -1269,24 +1269,24 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-10,DSNY,Litter Basket Request,13,13,0,5,13,115.02,138.53
 2026-12-10,DSNY,Lot Condition,2,0,0,0,0,,
 2026-12-10,DSNY,Missed Collection,172,172,37,143,170,31.38,100.61
-2026-12-10,DSNY,Obstruction,53,48,13,39,46,35.88,94.7
+2026-12-10,DSNY,Obstruction,53,49,13,39,46,40.2,99.56
 2026-12-10,DSNY,Residential Disposal Complaint,31,29,5,20,28,43.54,137.67
 2026-12-10,DSNY,Sanitation Worker or Vehicle Complaint,5,4,1,2,4,58.1,111.11
-2026-12-10,DSNY,Street Sweeping Complaint,55,53,11,35,50,49.69,125.98
+2026-12-10,DSNY,Street Sweeping Complaint,55,55,11,35,50,49.69,157.25
 2026-12-10,DSNY,Vendor Enforcement,85,85,85,85,85,0.3,0.52
 2026-12-10,EDC,Noise - Helicopter,39,0,0,0,0,,
 2026-12-10,HPD,Appliance,106,38,0,8,22,164.57,252.12
-2026-12-10,HPD,Door/Window,183,67,0,9,54,134.87,227.38
-2026-12-10,HPD,Electric,172,104,4,38,86,111.35,188.91
+2026-12-10,HPD,Door/Window,183,72,0,9,54,135.93,257.19
+2026-12-10,HPD,Electric,172,106,4,38,86,112.08,208.75
 2026-12-10,HPD,Elevator,6,0,0,0,0,,
-2026-12-10,HPD,Flooring/Stairs,102,49,0,7,37,144.59,230.49
-2026-12-10,HPD,General,182,52,1,11,37,141.07,230.29
+2026-12-10,HPD,Flooring/Stairs,102,50,0,7,37,144.59,232.33
+2026-12-10,HPD,General,182,58,1,11,37,148.72,262.08
 2026-12-10,HPD,Heat/Hot Water,1487,1367,95,631,1244,80.05,147.32
 2026-12-10,HPD,Outside Building,3,3,0,0,2,145.75,201.6
-2026-12-10,HPD,Paint/Plaster,253,124,3,21,97,134.19,215.91
-2026-12-10,HPD,Plumbing,283,143,4,38,113,116.86,219.94
-2026-12-10,HPD,Safety,72,50,1,24,44,78.52,211.25
-2026-12-10,HPD,Unsanitary Condition,482,173,4,35,127,133.3,211.26
+2026-12-10,HPD,Paint/Plaster,253,127,3,21,97,136.02,223.93
+2026-12-10,HPD,Plumbing,283,151,4,38,113,119.87,256.23
+2026-12-10,HPD,Safety,72,51,1,24,44,82.14,211.85
+2026-12-10,HPD,Unsanitary Condition,482,179,4,35,127,133.96,225.38
 2026-12-10,HPD,Water Leak,161,75,2,19,60,133.31,205.66
 2026-12-10,NYPD,Abandoned Vehicle,253,253,252,253,253,1.27,6.89
 2026-12-10,NYPD,Animal-Abuse,45,45,45,45,45,1.66,5.48
@@ -1318,15 +1318,15 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-10,TLC,Taxi Compliment,2,0,0,0,0,,
 2026-12-10,TLC,Taxi Report,5,0,0,0,0,,
 2026-12-11,DCWP,Consumer Complaint,74,24,0,8,24,86.25,115.91
-2026-12-11,DEP,Air Quality,40,36,10,25,35,55.98,136.18
-2026-12-11,DEP,Green Infrastructure,1,0,0,0,0,,
+2026-12-11,DEP,Air Quality,40,36,10,24,34,55.98,142.1
+2026-12-11,DEP,Green Infrastructure,1,1,0,0,0,263.2,263.2
 2026-12-11,DEP,Hazardous Material,13,10,10,10,10,1.26,3.36
 2026-12-11,DEP,Industrial Waste,3,2,2,2,2,12.28,19.34
 2026-12-11,DEP,Lead,34,34,3,3,34,140.0,143.89
-2026-12-11,DEP,Noise,198,187,44,77,179,81.87,141.2
-2026-12-11,DEP,Sewer Maintenance,61,52,39,47,52,4.09,67.5
+2026-12-11,DEP,Noise,198,187,43,76,178,85.63,144.59
+2026-12-11,DEP,Sewer Maintenance,61,52,38,46,51,4.12,71.59
 2026-12-11,DEP,Water Conservation,5,5,1,2,5,72.76,103.6
-2026-12-11,DEP,Water Maintenance,123,109,86,95,109,5.8,83.01
+2026-12-11,DEP,Water Maintenance,123,111,84,93,108,6.9,94.41
 2026-12-11,DEP,Water Quality,4,3,1,3,3,44.89,65.41
 2026-12-11,DHS,Encampment,154,154,154,154,154,4.24,8.54
 2026-12-11,DHS,Homeless Person Assistance,134,128,99,120,126,10.48,54.42
@@ -1349,13 +1349,13 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-11,DOHMH,Drinking Water,2,1,0,0,1,73.09,73.09
 2026-12-11,DOHMH,Food Establishment,63,2,1,1,2,59.72,93.06
 2026-12-11,DOHMH,Food Poisoning,9,5,0,0,5,93.51,94.74
-2026-12-11,DOHMH,Indoor Air Quality,38,22,0,0,21,98.35,150.85
+2026-12-11,DOHMH,Indoor Air Quality,38,23,0,0,21,98.4,151.44
 2026-12-11,DOHMH,Indoor Sewage,3,0,0,0,0,,
 2026-12-11,DOHMH,Mobile Food Vendor,7,0,0,0,0,,
 2026-12-11,DOHMH,Mold,1,1,0,0,1,148.38,148.38
 2026-12-11,DOHMH,Non-Residential Heat,2,0,0,0,0,,
 2026-12-11,DOHMH,Pet Sale,2,2,0,0,0,241.71,242.01
-2026-12-11,DOHMH,Rodent,78,8,0,0,4,165.36,251.33
+2026-12-11,DOHMH,Rodent,78,12,0,0,4,247.05,267.71
 2026-12-11,DOHMH,Smoking or Vaping,33,1,0,0,0,262.07,262.07
 2026-12-11,DOHMH,Tobacco or Non-Tobacco Sale,1,0,0,0,0,,
 2026-12-11,DOHMH,Unleashed Dog,3,1,0,0,0,242.72,242.72
@@ -1367,21 +1367,21 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-11,DOT,Bus Stop Shelter Complaint,2,2,1,1,2,72.44,126.26
 2026-12-11,DOT,Bus Stop Shelter Placement,1,1,1,1,1,3.41,3.41
 2026-12-11,DOT,Citi Bike,1,1,0,0,1,141.82,141.82
-2026-12-11,DOT,Curb Condition,23,7,0,0,3,169.39,171.55
+2026-12-11,DOT,Curb Condition,23,12,0,0,3,171.85,265.15
 2026-12-11,DOT,E-Scooter,2,2,0,2,2,64.78,65.24
 2026-12-11,DOT,Ferry Complaint,1,1,0,0,1,97.49,97.49
 2026-12-11,DOT,Ferry Inquiry,1,1,0,1,1,65.19,65.19
 2026-12-11,DOT,Highway Condition,7,5,0,4,5,69.53,75.73
-2026-12-11,DOT,Highway Sign - Damaged,1,0,0,0,0,,
+2026-12-11,DOT,Highway Sign - Damaged,1,1,0,0,0,253.22,253.22
 2026-12-11,DOT,Municipal Parking Facility,1,0,0,0,0,,
 2026-12-11,DOT,Outdoor Dining,8,5,0,0,4,134.43,201.79
-2026-12-11,DOT,Sidewalk Condition,81,70,1,7,63,120.24,161.91
-2026-12-11,DOT,Street Condition,221,196,63,103,180,70.72,164.73
-2026-12-11,DOT,Street Light Condition,180,18,0,1,18,145.82,167.18
+2026-12-11,DOT,Sidewalk Condition,81,71,1,7,63,120.82,168.89
+2026-12-11,DOT,Street Condition,221,198,63,103,180,70.76,165.46
+2026-12-11,DOT,Street Light Condition,180,26,0,1,18,157.28,230.08
 2026-12-11,DOT,Street Sign - Damaged,14,9,0,3,5,162.32,246.67
-2026-12-11,DOT,Street Sign - Dangling,19,13,1,2,12,113.72,157.79
+2026-12-11,DOT,Street Sign - Dangling,19,15,1,2,12,125.29,258.67
 2026-12-11,DOT,Street Sign - Missing,13,7,0,1,7,96.06,147.15
-2026-12-11,DOT,Traffic Signal Condition,111,110,98,107,109,3.09,28.47
+2026-12-11,DOT,Traffic Signal Condition,111,111,98,107,109,3.13,33.9
 2026-12-11,DPR,Animal in a Park,21,21,21,21,21,8.17,9.72
 2026-12-11,DPR,Damaged Tree,49,23,6,11,20,72.95,169.88
 2026-12-11,DPR,Dead/Dying Tree,18,11,0,7,9,66.82,237.04
@@ -1396,36 +1396,36 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-11,DSNY,Abandoned Vehicle,95,95,32,77,95,36.57,84.24
 2026-12-11,DSNY,Commercial Disposal Complaint,2,2,2,2,2,11.29,19.89
 2026-12-11,DSNY,Dead Animal,28,28,8,23,28,28.69,76.0
-2026-12-11,DSNY,Dirty Condition,157,153,37,104,146,60.99,99.66
+2026-12-11,DSNY,Dirty Condition,157,154,37,104,146,61.17,100.21
 2026-12-11,DSNY,Dumpster Complaint,4,4,0,2,4,59.35,127.7
 2026-12-11,DSNY,Graffiti,22,5,4,5,5,16.68,43.76
 2026-12-11,DSNY,Highway Condition,1,1,0,0,1,94.15,94.15
-2026-12-11,DSNY,Illegal Dumping,109,106,20,73,100,60.36,119.17
+2026-12-11,DSNY,Illegal Dumping,109,107,20,73,100,60.63,128.68
 2026-12-11,DSNY,Illegal Posting,17,17,0,5,11,100.16,236.14
 2026-12-11,DSNY,Litter Basket Complaint,4,4,0,1,3,78.39,192.26
 2026-12-11,DSNY,Litter Basket Request,21,21,4,12,21,62.51,114.67
 2026-12-11,DSNY,Lot Condition,2,0,0,0,0,,
 2026-12-11,DSNY,Missed Collection,165,165,25,119,165,28.77,98.76
-2026-12-11,DSNY,Obstruction,62,57,25,46,57,27.17,76.43
+2026-12-11,DSNY,Obstruction,62,59,25,46,57,29.28,93.55
 2026-12-11,DSNY,Recycling Basket Complaint,1,1,0,0,1,96.21,96.21
 2026-12-11,DSNY,Residential Disposal Complaint,37,33,10,18,29,68.58,174.76
 2026-12-11,DSNY,Sanitation Worker or Vehicle Complaint,14,11,0,2,9,107.99,233.7
 2026-12-11,DSNY,Street Sweeping Complaint,52,52,10,33,44,30.1,171.73
 2026-12-11,DSNY,Vendor Enforcement,126,126,126,126,126,0.3,0.5
 2026-12-11,EDC,Noise - Helicopter,21,0,0,0,0,,
-2026-12-11,HPD,Appliance,82,23,1,5,16,140.54,215.74
-2026-12-11,HPD,Door/Window,169,56,1,13,42,121.93,206.01
-2026-12-11,HPD,Electric,157,77,2,26,72,112.24,156.76
+2026-12-11,HPD,Appliance,82,25,1,5,16,151.54,225.8
+2026-12-11,HPD,Door/Window,169,60,1,13,42,132.28,227.98
+2026-12-11,HPD,Electric,157,78,2,26,72,112.26,157.41
 2026-12-11,HPD,Elevator,7,2,0,0,1,162.69,184.56
 2026-12-11,HPD,Flooring/Stairs,92,35,1,9,26,136.72,196.23
-2026-12-11,HPD,General,160,26,1,9,22,113.88,190.34
+2026-12-11,HPD,General,160,27,1,9,22,113.93,218.44
 2026-12-11,HPD,Heat/Hot Water,1344,1291,73,438,1278,93.94,157.88
 2026-12-11,HPD,Outside Building,18,16,0,0,8,171.27,190.63
-2026-12-11,HPD,Paint/Plaster,211,96,4,29,80,116.43,194.17
-2026-12-11,HPD,Plumbing,287,132,3,29,118,114.28,172.94
+2026-12-11,HPD,Paint/Plaster,211,100,4,29,80,117.87,210.52
+2026-12-11,HPD,Plumbing,287,136,3,29,118,115.76,202.2
 2026-12-11,HPD,Safety,58,26,3,10,25,108.89,148.79
-2026-12-11,HPD,Unsanitary Condition,440,123,3,21,98,135.36,203.0
-2026-12-11,HPD,Water Leak,152,53,0,10,42,137.59,203.16
+2026-12-11,HPD,Unsanitary Condition,440,127,3,21,98,136.75,208.59
+2026-12-11,HPD,Water Leak,152,54,0,10,42,137.61,207.8
 2026-12-11,NYPD,Abandoned Vehicle,243,243,239,243,243,2.82,10.52
 2026-12-11,NYPD,Animal-Abuse,37,37,37,37,37,4.45,9.53
 2026-12-11,NYPD,Bike/Roller/Skate,6,6,6,6,6,2.24,6.7
@@ -1448,7 +1448,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-11,NYPD,Urinating in Public,3,3,3,3,3,1.22,15.12
 2026-12-11,OOS,Cannabis Retailer,15,2,0,0,2,94.44,109.9
 2026-12-11,OTI,LinkNYC,3,3,0,0,3,138.67,138.82
-2026-12-11,TLC,For Hire Vehicle Complaint,68,0,0,0,0,,
+2026-12-11,TLC,For Hire Vehicle Complaint,68,1,0,0,0,264.87,264.87
 2026-12-11,TLC,For Hire Vehicle Report,7,0,0,0,0,,
 2026-12-11,TLC,Green Taxi Complaint,2,2,0,2,2,67.02,70.71
 2026-12-11,TLC,Lost Property,31,31,3,6,31,86.38,96.24
@@ -1460,15 +1460,15 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-12,DEP,Hazardous Material,3,1,1,1,1,1.61,1.61
 2026-12-12,DEP,Industrial Waste,4,2,1,2,2,33.45,58.81
 2026-12-12,DEP,Lead,27,26,0,0,26,139.64,147.59
-2026-12-12,DEP,Noise,206,175,7,65,146,94.05,170.84
+2026-12-12,DEP,Noise,206,175,7,65,139,94.05,171.37
 2026-12-12,DEP,Sewer Maintenance,43,41,33,38,41,3.59,62.73
 2026-12-12,DEP,Waste Water Treatment Plant,1,1,1,1,1,1.1,1.1
 2026-12-12,DEP,Water Conservation,5,5,0,2,5,95.64,96.1
-2026-12-12,DEP,Water Maintenance,94,75,52,64,73,8.41,102.21
+2026-12-12,DEP,Water Maintenance,94,76,52,64,73,9.19,111.8
 2026-12-12,DEP,Water Quality,2,2,0,1,2,81.46,90.54
 2026-12-12,DHS,Encampment,132,132,131,132,132,8.74,13.42
-2026-12-12,DHS,Homeless Person Assistance,85,83,56,78,80,11.59,41.48
-2026-12-12,DOB,Boilers,15,15,13,13,15,0.0,62.77
+2026-12-12,DHS,Homeless Person Assistance,85,84,56,78,80,11.73,42.82
+2026-12-12,DOB,Boilers,15,15,11,11,13,0.0,185.69
 2026-12-12,DOB,Building/Use,28,28,27,28,28,0.0,0.0
 2026-12-12,DOB,Electrical,10,10,0,3,10,79.96,110.74
 2026-12-12,DOB,Elevator,35,35,23,35,35,0.0,57.96
@@ -1487,7 +1487,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-12,DOHMH,Indoor Air Quality,13,9,0,1,9,90.02,105.82
 2026-12-12,DOHMH,Indoor Sewage,4,0,0,0,0,,
 2026-12-12,DOHMH,Mobile Food Vendor,6,0,0,0,0,,
-2026-12-12,DOHMH,Rodent,54,21,0,2,20,81.14,122.55
+2026-12-12,DOHMH,Rodent,54,26,0,2,20,83.91,244.61
 2026-12-12,DOHMH,Smoking or Vaping,22,2,0,0,1,163.01,211.31
 2026-12-12,DOHMH,Tattooing,2,0,0,0,0,,
 2026-12-12,DOHMH,Unleashed Dog,4,4,0,0,2,162.19,221.61
@@ -1496,22 +1496,22 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-12,DOT,Bike Rack,1,1,0,1,1,45.34,45.34
 2026-12-12,DOT,Broken Parking Meter,15,15,0,14,15,66.48,71.72
 2026-12-12,DOT,Bus Stop Shelter Complaint,1,1,0,1,1,40.11,40.11
-2026-12-12,DOT,Curb Condition,13,8,0,2,7,140.92,167.67
+2026-12-12,DOT,Curb Condition,13,11,0,2,7,144.51,228.49
 2026-12-12,DOT,Ferry Inquiry,2,2,0,2,2,42.77,43.76
 2026-12-12,DOT,Highway Condition,13,6,0,4,6,60.96,119.64
 2026-12-12,DOT,Outdoor Dining,4,2,0,0,2,98.25,108.11
 2026-12-12,DOT,Sidewalk Condition,34,27,0,3,25,92.53,145.18
 2026-12-12,DOT,Street Condition,87,78,14,56,76,48.91,142.49
-2026-12-12,DOT,Street Light Condition,88,8,0,4,8,65.03,108.86
-2026-12-12,DOT,Street Sign - Damaged,11,7,0,1,6,87.46,156.95
+2026-12-12,DOT,Street Light Condition,88,16,0,4,8,173.64,208.98
+2026-12-12,DOT,Street Sign - Damaged,11,9,0,1,6,99.7,234.4
 2026-12-12,DOT,Street Sign - Dangling,6,5,0,1,3,166.91,222.59
-2026-12-12,DOT,Street Sign - Missing,14,7,0,4,6,67.36,142.12
+2026-12-12,DOT,Street Sign - Missing,14,8,0,4,6,80.64,188.56
 2026-12-12,DOT,Traffic Signal Condition,68,68,66,68,68,1.84,18.56
 2026-12-12,DOT,Wayfinding,1,0,0,0,0,,
 2026-12-12,DPR,Animal in a Park,13,11,11,11,11,3.54,6.49
-2026-12-12,DPR,Damaged Tree,29,12,0,3,12,93.4,131.06
+2026-12-12,DPR,Damaged Tree,29,13,0,3,12,93.56,140.31
 2026-12-12,DPR,Dead/Dying Tree,5,2,0,0,1,169.87,194.83
-2026-12-12,DPR,Illegal Tree Damage,7,3,0,2,2,49.23,177.6
+2026-12-12,DPR,Illegal Tree Damage,7,4,0,2,2,129.46,231.49
 2026-12-12,DPR,Maintenance or Facility,47,14,0,4,14,106.49,141.96
 2026-12-12,DPR,Overgrown Tree/Branches,5,2,0,1,1,129.76,193.09
 2026-12-12,DPR,Root/Sewer/Sidewalk Condition,10,0,0,0,0,,
@@ -1522,7 +1522,7 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-12,DSNY,Abandoned Vehicle,57,56,16,50,56,58.74,76.91
 2026-12-12,DSNY,Commercial Disposal Complaint,4,4,2,3,4,24.27,118.99
 2026-12-12,DSNY,Dead Animal,30,30,1,19,30,67.19,99.65
-2026-12-12,DSNY,Dirty Condition,137,130,8,93,129,50.88,95.39
+2026-12-12,DSNY,Dirty Condition,137,132,8,93,129,50.96,100.09
 2026-12-12,DSNY,Dumpster Complaint,4,4,0,4,4,48.7,51.68
 2026-12-12,DSNY,Graffiti,26,3,0,3,3,27.96,27.99
 2026-12-12,DSNY,Highway Condition,2,0,0,0,0,,
@@ -1539,18 +1539,18 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-12,DSNY,Vendor Enforcement,75,75,75,75,75,0.36,0.54
 2026-12-12,EDC,Noise - Helicopter,20,0,0,0,0,,
 2026-12-12,HPD,Appliance,58,16,0,3,15,94.63,145.28
-2026-12-12,HPD,Door/Window,95,29,0,5,22,129.21,185.01
-2026-12-12,HPD,Electric,85,40,0,5,33,111.26,178.6
+2026-12-12,HPD,Door/Window,95,31,0,5,22,134.53,187.4
+2026-12-12,HPD,Electric,85,41,0,5,33,114.0,178.6
 2026-12-12,HPD,Elevator,16,8,0,2,6,117.33,185.47
 2026-12-12,HPD,Flooring/Stairs,41,18,0,2,13,138.87,194.93
-2026-12-12,HPD,General,83,28,0,7,20,116.1,186.07
+2026-12-12,HPD,General,83,32,0,7,20,126.26,227.55
 2026-12-12,HPD,Heat/Hot Water,1429,1394,39,334,1394,93.02,138.14
-2026-12-12,HPD,Outside Building,29,27,0,0,14,165.01,187.94
-2026-12-12,HPD,Paint/Plaster,127,61,0,12,42,116.51,206.07
-2026-12-12,HPD,Plumbing,175,81,1,17,75,103.7,164.15
-2026-12-12,HPD,Safety,44,23,0,3,16,116.79,185.32
-2026-12-12,HPD,Unsanitary Condition,299,88,0,10,61,130.92,205.39
-2026-12-12,HPD,Water Leak,119,43,0,5,29,138.98,187.12
+2026-12-12,HPD,Outside Building,29,29,0,0,14,182.97,187.94
+2026-12-12,HPD,Paint/Plaster,127,69,0,12,42,126.41,233.15
+2026-12-12,HPD,Plumbing,175,85,1,17,75,109.01,175.57
+2026-12-12,HPD,Safety,44,24,0,3,16,116.8,186.78
+2026-12-12,HPD,Unsanitary Condition,299,99,0,10,61,138.98,230.62
+2026-12-12,HPD,Water Leak,119,48,0,5,29,149.13,218.38
 2026-12-12,NYPD,Abandoned Vehicle,170,170,163,170,170,1.74,10.22
 2026-12-12,NYPD,Animal-Abuse,31,31,31,31,31,2.07,7.65
 2026-12-12,NYPD,Bike/Roller/Skate,3,3,3,3,3,14.82,16.64
@@ -1581,19 +1581,19 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-13,DEP,Air Quality,13,12,5,9,9,35.84,186.3
 2026-12-13,DEP,Hazardous Material,3,2,1,2,2,16.85,27.23
 2026-12-13,DEP,Lead,32,31,0,1,31,114.43,121.91
-2026-12-13,DEP,Noise,168,142,54,99,134,45.74,99.14
+2026-12-13,DEP,Noise,168,142,54,96,128,45.88,167.94
 2026-12-13,DEP,Sewer Maintenance,33,32,25,30,32,2.96,53.06
 2026-12-13,DEP,Water Conservation,1,1,1,1,1,14.76,14.76
-2026-12-13,DEP,Water Maintenance,79,63,53,56,61,7.9,71.38
+2026-12-13,DEP,Water Maintenance,79,64,52,55,61,8.58,87.26
 2026-12-13,DEP,Water Quality,2,2,1,2,2,22.06,28.3
 2026-12-13,DHS,Encampment,117,117,117,117,117,5.57,11.25
-2026-12-13,DHS,Homeless Person Assistance,95,90,72,87,88,7.63,43.49
+2026-12-13,DHS,Homeless Person Assistance,95,92,72,87,88,7.87,54.36
 2026-12-13,DOB,BEST/Site Safety,3,3,3,3,3,10.37,12.22
-2026-12-13,DOB,Boilers,18,18,15,15,16,0.0,126.75
+2026-12-13,DOB,Boilers,18,18,14,14,15,0.0,175.23
 2026-12-13,DOB,Building/Use,87,87,84,87,87,0.0,0.0
 2026-12-13,DOB,Electrical,4,4,1,1,4,84.39,85.69
 2026-12-13,DOB,Elevator,37,37,28,37,37,0.0,37.09
-2026-12-13,DOB,Emergency Response Team (ERT),10,10,9,9,10,0.0,15.3
+2026-12-13,DOB,Emergency Response Team (ERT),10,10,7,7,8,0.0,206.39
 2026-12-13,DOB,General Construction/Plumbing,57,57,43,53,57,5.45,60.78
 2026-12-13,DOB,Investigations and Discipline (IAD),1,1,1,1,1,12.12,12.12
 2026-12-13,DOB,Plumbing,4,4,1,4,4,33.03,43.44
@@ -1603,37 +1603,37 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-13,DOHMH,Construction Lead Dust,4,0,0,0,0,,
 2026-12-13,DOHMH,Food Establishment,42,0,0,0,0,,
 2026-12-13,DOHMH,Food Poisoning,6,3,0,3,3,55.83,63.44
-2026-12-13,DOHMH,Indoor Air Quality,27,21,0,17,21,53.58,79.64
+2026-12-13,DOHMH,Indoor Air Quality,27,22,0,17,21,54.31,90.03
 2026-12-13,DOHMH,Indoor Sewage,1,0,0,0,0,,
 2026-12-13,DOHMH,Mobile Food Vendor,6,0,0,0,0,,
 2026-12-13,DOHMH,Non-Residential Heat,1,0,0,0,0,,
-2026-12-13,DOHMH,Pet Sale,2,0,0,0,0,,
-2026-12-13,DOHMH,Rodent,64,29,0,20,27,57.03,124.97
+2026-12-13,DOHMH,Pet Sale,2,1,0,0,0,214.97,214.97
+2026-12-13,DOHMH,Rodent,64,33,0,20,27,63.1,216.07
 2026-12-13,DOHMH,Smoking or Vaping,11,1,0,0,0,191.78,191.78
 2026-12-13,DOHMH,Tattooing,1,0,0,0,0,,
 2026-12-13,DOHMH,Unleashed Dog,4,4,0,0,1,194.6,200.74
 2026-12-13,DOHMH,Unsanitary Animal Pvt Property,2,1,0,1,1,61.22,61.22
-2026-12-13,DOHMH,Unsanitary Pigeon Condition,8,2,0,0,2,83.32,83.43
+2026-12-13,DOHMH,Unsanitary Pigeon Condition,8,3,0,0,2,83.45,195.56
 2026-12-13,DOT,Bike Rack,1,0,0,0,0,,
 2026-12-13,DOT,Broken Parking Meter,1,1,0,1,1,41.93,41.93
 2026-12-13,DOT,Bus Stop Shelter Complaint,3,3,0,2,3,47.77,90.04
 2026-12-13,DOT,Citi Bike,1,1,0,0,1,92.37,92.37
-2026-12-13,DOT,Curb Condition,20,6,0,2,6,92.32,105.0
+2026-12-13,DOT,Curb Condition,20,11,0,2,6,112.47,218.18
 2026-12-13,DOT,Ferry Inquiry,2,2,2,2,2,13.03,13.34
-2026-12-13,DOT,Highway Condition,14,9,2,7,7,41.77,194.07
-2026-12-13,DOT,Outdoor Dining,10,4,1,2,4,52.74,107.44
+2026-12-13,DOT,Highway Condition,14,11,2,7,7,44.16,209.37
+2026-12-13,DOT,Outdoor Dining,10,5,1,2,4,80.42,178.32
 2026-12-13,DOT,Public Toilet,1,1,0,0,1,107.03,107.03
 2026-12-13,DOT,Sidewalk Condition,28,25,3,15,24,68.26,121.46
-2026-12-13,DOT,Street Condition,156,138,94,117,134,22.38,111.33
-2026-12-13,DOT,Street Light Condition,74,10,3,8,10,40.67,88.95
+2026-12-13,DOT,Street Condition,156,141,94,117,134,22.46,114.57
+2026-12-13,DOT,Street Light Condition,74,13,3,8,10,56.33,187.4
 2026-12-13,DOT,Street Sign - Damaged,9,8,0,2,6,94.65,197.09
 2026-12-13,DOT,Street Sign - Dangling,9,9,0,3,5,96.94,192.72
-2026-12-13,DOT,Street Sign - Missing,10,5,2,5,5,39.61,42.69
+2026-12-13,DOT,Street Sign - Missing,10,6,2,5,5,39.62,125.07
 2026-12-13,DOT,Traffic Signal Condition,74,74,69,72,72,2.06,17.94
 2026-12-13,DPR,Animal in a Park,11,11,7,11,11,4.48,32.14
 2026-12-13,DPR,Damaged Tree,33,13,2,6,13,72.57,116.95
-2026-12-13,DPR,Dead/Dying Tree,10,2,0,2,2,40.36,41.4
-2026-12-13,DPR,Illegal Tree Damage,8,2,1,1,1,102.66,167.54
+2026-12-13,DPR,Dead/Dying Tree,10,3,0,2,2,41.66,181.94
+2026-12-13,DPR,Illegal Tree Damage,8,3,1,1,1,183.76,216.17
 2026-12-13,DPR,Maintenance or Facility,39,12,3,7,11,42.31,112.16
 2026-12-13,DPR,New Tree Request,2,0,0,0,0,,
 2026-12-13,DPR,Overgrown Tree/Branches,13,1,0,1,1,45.99,45.99
@@ -1641,11 +1641,11 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-13,DPR,Uprooted Stump,1,0,0,0,0,,
 2026-12-13,DPR,Violation of Park Rules,6,6,6,6,6,1.69,3.64
 2026-12-13,DPR,Wood Pile Remaining,2,1,0,0,1,100.9,100.9
-2026-12-13,DSNY,Abandoned Bike,7,6,1,6,6,32.93,51.39
+2026-12-13,DSNY,Abandoned Bike,7,7,1,6,6,35.54,116.44
 2026-12-13,DSNY,Abandoned Vehicle,80,80,3,72,80,41.47,67.4
 2026-12-13,DSNY,Commercial Disposal Complaint,3,3,1,2,3,26.64,99.72
 2026-12-13,DSNY,Dead Animal,37,37,8,34,37,27.04,50.31
-2026-12-13,DSNY,Dirty Condition,175,173,26,144,167,47.19,84.85
+2026-12-13,DSNY,Dirty Condition,175,174,26,144,167,47.23,88.27
 2026-12-13,DSNY,Dumpster Complaint,2,2,1,1,2,56.83,89.95
 2026-12-13,DSNY,Graffiti,20,6,6,6,6,9.82,19.94
 2026-12-13,DSNY,Highway Condition,2,2,0,1,2,104.12,132.83
@@ -1663,18 +1663,18 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-13,DSNY,Vendor Enforcement,53,53,53,53,53,0.37,0.55
 2026-12-13,EDC,Noise - Helicopter,11,0,0,0,0,,
 2026-12-13,HPD,Appliance,48,9,0,1,8,137.27,170.98
-2026-12-13,HPD,Door/Window,112,42,2,7,38,113.6,159.82
-2026-12-13,HPD,Electric,79,22,1,5,22,114.97,145.94
+2026-12-13,HPD,Door/Window,112,43,2,7,38,113.6,177.1
+2026-12-13,HPD,Electric,79,25,1,5,22,115.59,190.27
 2026-12-13,HPD,Elevator,9,2,0,0,2,146.93,146.95
-2026-12-13,HPD,Flooring/Stairs,58,24,0,9,20,82.69,181.07
-2026-12-13,HPD,General,93,14,0,2,13,132.4,164.76
-2026-12-13,HPD,Heat/Hot Water,1062,1055,29,359,1051,85.86,117.9
+2026-12-13,HPD,Flooring/Stairs,58,26,0,9,20,83.58,182.93
+2026-12-13,HPD,General,93,20,0,2,13,146.95,206.98
+2026-12-13,HPD,Heat/Hot Water,1062,1056,29,359,1051,85.9,117.97
 2026-12-13,HPD,Outside Building,9,7,0,0,7,141.26,141.35
-2026-12-13,HPD,Paint/Plaster,136,57,0,17,53,93.29,161.39
-2026-12-13,HPD,Plumbing,156,66,1,25,62,94.11,161.87
+2026-12-13,HPD,Paint/Plaster,136,61,0,17,53,94.26,181.28
+2026-12-13,HPD,Plumbing,156,68,1,25,62,99.77,166.06
 2026-12-13,HPD,Safety,21,4,0,1,4,92.15,144.94
-2026-12-13,HPD,Unsanitary Condition,283,65,0,13,59,108.79,164.56
-2026-12-13,HPD,Water Leak,89,31,0,5,30,128.75,161.25
+2026-12-13,HPD,Unsanitary Condition,283,71,0,13,59,117.0,194.5
+2026-12-13,HPD,Water Leak,89,32,0,5,30,129.86,163.05
 2026-12-13,NYPD,Abandoned Vehicle,129,129,129,129,129,2.05,7.54
 2026-12-13,NYPD,Animal-Abuse,28,28,28,28,28,1.88,7.83
 2026-12-13,NYPD,Bike/Roller/Skate,13,13,13,13,13,0.81,2.35
@@ -1701,30 +1701,30 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-13,TLC,Lost Property,17,17,2,7,17,106.77,118.35
 2026-12-13,TLC,Taxi Complaint,46,0,0,0,0,,
 2026-12-14,DCWP,Consumer Complaint,91,25,11,17,25,27.37,93.41
-2026-12-14,DEP,Air Quality,64,55,37,53,55,4.56,47.35
-2026-12-14,DEP,Green Infrastructure,4,1,1,1,1,5.13,5.13
-2026-12-14,DEP,Hazardous Material,5,4,4,4,4,1.06,2.18
+2026-12-14,DEP,Air Quality,64,59,37,53,55,5.84,71.16
+2026-12-14,DEP,Green Infrastructure,4,3,1,1,1,191.11,197.37
+2026-12-14,DEP,Hazardous Material,5,5,5,5,5,1.15,2.29
 2026-12-14,DEP,Industrial Waste,1,1,1,1,1,11.57,11.57
 2026-12-14,DEP,Lead,39,39,3,33,39,45.82,99.45
-2026-12-14,DEP,Noise,180,165,63,153,165,32.31,66.67
-2026-12-14,DEP,Sewer Maintenance,262,219,185,215,219,7.46,39.96
+2026-12-14,DEP,Noise,180,168,62,151,162,34.26,69.98
+2026-12-14,DEP,Sewer Maintenance,262,231,190,222,230,8.95,41.59
 2026-12-14,DEP,Water Conservation,5,5,5,5,5,0.71,9.15
-2026-12-14,DEP,Water Maintenance,127,107,93,106,107,2.74,25.55
+2026-12-14,DEP,Water Maintenance,127,108,88,103,107,3.48,35.12
 2026-12-14,DEP,Water Quality,1,1,0,1,1,30.69,30.69
 2026-12-14,DHS,Encampment,220,220,220,220,220,6.32,9.5
 2026-12-14,DHS,Homeless Person Assistance,143,134,119,128,134,6.96,26.24
 2026-12-14,DOB,BEST/Site Safety,4,4,3,3,4,11.15,64.79
-2026-12-14,DOB,Boilers,9,9,8,8,9,0.0,43.74
+2026-12-14,DOB,Boilers,9,9,7,7,8,0.0,169.03
 2026-12-14,DOB,Building/Use,111,111,110,110,111,0.0,0.0
 2026-12-14,DOB,Cranes and Derricks,1,1,1,1,1,0.0,0.0
-2026-12-14,DOB,Electrical,6,6,0,4,6,58.88,130.24
+2026-12-14,DOB,Electrical,6,6,0,3,5,91.87,157.25
 2026-12-14,DOB,Elevator,57,57,55,55,57,0.0,13.81
 2026-12-14,DOB,Emergency Response Team (ERT),7,7,5,5,7,0.0,76.83
 2026-12-14,DOB,General Construction/Plumbing,121,121,99,114,121,0.0,53.45
 2026-12-14,DOB,Investigations and Discipline (IAD),5,5,4,5,5,9.93,39.14
 2026-12-14,DOB,Plumbing,12,12,7,8,12,0.0,81.51
 2026-12-14,DOB,Real Time Enforcement,22,22,21,21,22,3.46,15.32
-2026-12-14,DOB,Special Projects Inspection Team (SPIT),4,4,4,4,4,0.0,0.0
+2026-12-14,DOB,Special Projects Inspection Team (SPIT),4,4,3,3,3,0.0,122.42
 2026-12-14,DOHMH,Asbestos,4,1,0,1,1,52.34,52.34
 2026-12-14,DOHMH,Beach/Pool/Sauna Complaint,2,2,0,2,2,31.58,31.97
 2026-12-14,DOHMH,Building Drinking Water Tank,1,1,0,1,1,42.78,42.78
@@ -1734,52 +1734,52 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-14,DOHMH,Food Establishment,51,0,0,0,0,,
 2026-12-14,DOHMH,Food Poisoning,14,7,0,7,7,35.02,49.8
 2026-12-14,DOHMH,Illegal Animal Kept as Pet,2,2,0,0,0,176.68,179.72
-2026-12-14,DOHMH,Indoor Air Quality,37,32,0,30,32,43.46,54.08
+2026-12-14,DOHMH,Indoor Air Quality,37,34,0,30,32,43.93,73.04
 2026-12-14,DOHMH,Indoor Sewage,5,0,0,0,0,,
 2026-12-14,DOHMH,Mobile Food Vendor,8,0,0,0,0,,
 2026-12-14,DOHMH,Non-Residential Heat,3,0,0,0,0,,
 2026-12-14,DOHMH,Pet Sale,1,1,0,1,1,57.56,57.56
-2026-12-14,DOHMH,Rodent,114,30,0,15,28,74.91,106.44
+2026-12-14,DOHMH,Rodent,114,41,0,15,28,95.53,196.42
 2026-12-14,DOHMH,Smoking or Vaping,19,2,0,0,2,98.83,102.84
-2026-12-14,DOHMH,Unleashed Dog,5,4,0,3,3,57.68,135.5
+2026-12-14,DOHMH,Unleashed Dog,5,5,0,3,3,58.53,186.66
 2026-12-14,DOHMH,Unsanitary Animal Pvt Property,8,4,0,1,4,97.31,103.15
 2026-12-14,DOHMH,Unsanitary Pigeon Condition,5,3,0,2,3,59.64,70.33
 2026-12-14,DOT,Bench,1,0,0,0,0,,
 2026-12-14,DOT,Bridge Condition,1,1,1,1,1,11.95,11.95
 2026-12-14,DOT,Broken Parking Meter,10,10,2,10,10,28.85,29.59
 2026-12-14,DOT,Bus Stop Shelter Complaint,5,5,3,5,5,22.15,69.47
-2026-12-14,DOT,Curb Condition,26,1,0,1,1,45.39,45.39
+2026-12-14,DOT,Curb Condition,26,12,0,1,1,196.71,199.24
 2026-12-14,DOT,E-Scooter,1,1,1,1,1,2.89,2.89
 2026-12-14,DOT,Ferry Inquiry,1,1,1,1,1,8.55,8.55
-2026-12-14,DOT,Highway Condition,15,11,2,4,11,93.39,161.24
+2026-12-14,DOT,Highway Condition,15,13,2,4,11,96.21,185.08
 2026-12-14,DOT,Outdoor Dining,3,1,0,1,1,45.0,45.0
-2026-12-14,DOT,Sidewalk Condition,83,26,3,13,25,71.88,97.7
-2026-12-14,DOT,Street Condition,225,190,133,167,186,21.57,89.96
-2026-12-14,DOT,Street Light Condition,187,23,5,9,23,90.45,90.81
-2026-12-14,DOT,Street Sign - Damaged,12,4,1,3,4,37.17,67.31
+2026-12-14,DOT,Sidewalk Condition,83,48,3,13,25,131.08,197.42
+2026-12-14,DOT,Street Condition,225,195,133,167,186,21.68,93.26
+2026-12-14,DOT,Street Light Condition,187,28,5,9,27,90.55,160.45
+2026-12-14,DOT,Street Sign - Damaged,12,5,1,3,4,49.09,142.06
 2026-12-14,DOT,Street Sign - Dangling,17,14,2,4,12,90.58,167.98
-2026-12-14,DOT,Street Sign - Missing,11,8,5,6,8,21.48,74.22
+2026-12-14,DOT,Street Sign - Missing,11,9,5,6,8,23.11,101.2
 2026-12-14,DOT,Traffic Signal Condition,241,241,204,234,239,3.08,43.97
 2026-12-14,DPR,Animal in a Park,9,8,8,8,8,3.1,4.03
 2026-12-14,DPR,Damaged Tree,56,30,9,22,30,39.37,84.26
 2026-12-14,DPR,Dead/Dying Tree,15,3,1,1,3,76.92,147.72
-2026-12-14,DPR,Illegal Tree Damage,8,2,1,2,2,33.99,44.57
+2026-12-14,DPR,Illegal Tree Damage,8,3,1,2,2,47.21,167.54
 2026-12-14,DPR,Maintenance or Facility,66,27,15,16,25,18.72,100.84
 2026-12-14,DPR,New Tree Request,5,0,0,0,0,,
 2026-12-14,DPR,Overgrown Tree/Branches,25,2,0,0,2,115.49,148.93
 2026-12-14,DPR,Root/Sewer/Sidewalk Condition,27,0,0,0,0,,
 2026-12-14,DPR,Uprooted Stump,1,0,0,0,0,,
 2026-12-14,DPR,Violation of Park Rules,4,4,4,4,4,3.14,13.42
-2026-12-14,DPR,Wood Pile Remaining,7,4,1,2,4,59.06,93.25
+2026-12-14,DPR,Wood Pile Remaining,7,5,1,2,4,77.45,150.52
 2026-12-14,DSNY,Abandoned Bike,6,6,0,4,6,28.3,85.48
 2026-12-14,DSNY,Abandoned Vehicle,107,107,41,101,107,34.11,64.84
-2026-12-14,DSNY,Commercial Disposal Complaint,9,5,4,5,5,0.47,15.02
+2026-12-14,DSNY,Commercial Disposal Complaint,9,6,4,5,5,0.52,103.42
 2026-12-14,DSNY,Dead Animal,22,22,7,19,22,26.62,72.61
-2026-12-14,DSNY,Dirty Condition,225,216,62,189,213,29.6,78.41
+2026-12-14,DSNY,Dirty Condition,225,218,62,189,213,29.66,95.83
 2026-12-14,DSNY,Dumpster Complaint,6,6,1,6,6,45.55,70.17
 2026-12-14,DSNY,Graffiti,87,20,5,20,20,40.69,41.11
 2026-12-14,DSNY,Highway Condition,2,1,0,0,0,168.15,168.15
-2026-12-14,DSNY,Illegal Dumping,111,109,18,84,107,45.83,103.26
+2026-12-14,DSNY,Illegal Dumping,111,110,18,84,107,45.83,104.76
 2026-12-14,DSNY,Illegal Posting,21,21,15,21,21,20.17,44.9
 2026-12-14,DSNY,Incorrect Data,1,0,0,0,0,,
 2026-12-14,DSNY,Litter Basket Complaint,2,2,0,2,2,46.79,47.5
@@ -1789,22 +1789,22 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-14,DSNY,Obstruction,39,35,13,32,35,29.72,66.29
 2026-12-14,DSNY,Residential Disposal Complaint,22,19,5,17,19,28.48,70.66
 2026-12-14,DSNY,Sanitation Worker or Vehicle Complaint,9,6,1,3,4,61.14,168.3
-2026-12-14,DSNY,Street Sweeping Complaint,38,34,7,27,34,28.76,89.59
+2026-12-14,DSNY,Street Sweeping Complaint,38,36,7,27,34,29.55,99.52
 2026-12-14,DSNY,Vendor Enforcement,40,40,40,40,40,0.34,0.49
 2026-12-14,EDC,Noise - Helicopter,6,0,0,0,0,,
-2026-12-14,HPD,Appliance,118,23,0,7,23,87.86,157.49
-2026-12-14,HPD,Door/Window,191,52,0,24,52,86.64,151.96
-2026-12-14,HPD,Electric,153,52,1,29,52,66.08,115.54
-2026-12-14,HPD,Elevator,12,6,0,1,6,132.72,141.66
-2026-12-14,HPD,Flooring/Stairs,119,29,1,14,29,81.12,139.68
-2026-12-14,HPD,General,130,14,0,4,14,126.74,156.34
+2026-12-14,HPD,Appliance,118,26,0,7,23,94.01,172.3
+2026-12-14,HPD,Door/Window,191,56,0,24,52,87.5,160.14
+2026-12-14,HPD,Electric,153,56,1,29,52,69.67,147.74
+2026-12-14,HPD,Elevator,12,7,0,1,6,138.28,157.89
+2026-12-14,HPD,Flooring/Stairs,119,36,1,14,29,107.75,185.66
+2026-12-14,HPD,General,130,18,0,4,14,137.79,183.46
 2026-12-14,HPD,Heat/Hot Water,973,965,18,587,965,66.99,93.98
-2026-12-14,HPD,Outside Building,27,18,0,2,18,138.48,142.07
-2026-12-14,HPD,Paint/Plaster,312,112,4,54,112,80.77,153.22
-2026-12-14,HPD,Plumbing,302,119,2,40,119,90.17,139.05
-2026-12-14,HPD,Safety,69,22,0,8,22,90.15,150.41
-2026-12-14,HPD,Unsanitary Condition,576,106,1,34,106,100.67,156.2
-2026-12-14,HPD,Water Leak,452,89,1,21,89,94.87,152.48
+2026-12-14,HPD,Outside Building,27,20,0,2,18,138.76,146.48
+2026-12-14,HPD,Paint/Plaster,312,131,4,54,112,90.17,180.41
+2026-12-14,HPD,Plumbing,302,130,2,40,119,91.0,158.79
+2026-12-14,HPD,Safety,69,27,0,8,22,118.34,182.77
+2026-12-14,HPD,Unsanitary Condition,576,128,1,34,106,113.04,178.42
+2026-12-14,HPD,Water Leak,452,107,1,21,89,105.86,176.82
 2026-12-14,NYPD,Abandoned Vehicle,245,245,245,245,245,2.3,10.42
 2026-12-14,NYPD,Animal-Abuse,23,23,23,23,23,1.35,5.03
 2026-12-14,NYPD,Bike/Roller/Skate,4,4,4,4,4,1.98,17.1
@@ -1831,21 +1831,21 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-14,TLC,Taxi Licensee Complaint,1,0,0,0,0,,
 2026-12-14,TLC,Taxi Report,2,0,0,0,0,,
 2026-12-15,DCWP,Consumer Complaint,77,29,11,24,29,28.37,75.12
-2026-12-15,DEP,Air Quality,48,36,20,35,36,23.19,29.52
+2026-12-15,DEP,Air Quality,48,37,19,34,36,23.55,29.74
 2026-12-15,DEP,Green Infrastructure,5,0,0,0,0,,
-2026-12-15,DEP,Hazardous Material,7,4,4,4,4,1.27,3.12
+2026-12-15,DEP,Hazardous Material,7,4,3,3,4,2.85,111.58
 2026-12-15,DEP,Lead,47,43,31,42,43,21.52,31.89
-2026-12-15,DEP,Noise,233,197,95,163,197,25.41,135.27
-2026-12-15,DEP,Sewer Maintenance,180,146,128,145,146,7.37,26.16
+2026-12-15,DEP,Noise,233,204,95,162,199,26.66,143.29
+2026-12-15,DEP,Sewer Maintenance,180,158,132,152,158,8.99,35.02
 2026-12-15,DEP,Water Conservation,5,4,4,4,4,1.19,12.76
-2026-12-15,DEP,Water Maintenance,142,126,112,124,126,0.38,25.61
+2026-12-15,DEP,Water Maintenance,142,127,111,124,127,0.38,27.96
 2026-12-15,DEP,Water Quality,3,3,3,3,3,5.51,14.55
 2026-12-15,DHS,Encampment,169,169,169,169,169,5.95,12.59
 2026-12-15,DHS,Homeless Person Assistance,121,113,102,107,113,6.43,23.67
 2026-12-15,DOB,BEST/Site Safety,1,1,1,1,1,8.72,8.72
-2026-12-15,DOB,Boilers,11,11,11,11,11,0.0,0.0
+2026-12-15,DOB,Boilers,11,11,10,10,11,0.0,0.0
 2026-12-15,DOB,Building/Use,62,62,57,57,62,0.0,4.96
-2026-12-15,DOB,Electrical,5,5,1,2,5,107.95,109.01
+2026-12-15,DOB,Electrical,5,5,1,1,5,108.0,135.1
 2026-12-15,DOB,Elevator,76,76,73,76,76,0.0,13.34
 2026-12-15,DOB,Emergency Response Team (ERT),2,2,2,2,2,0.0,0.0
 2026-12-15,DOB,General Construction/Plumbing,131,131,107,129,131,0.0,38.01
@@ -1858,58 +1858,58 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-15,DOHMH,Construction Lead Dust,5,0,0,0,0,,
 2026-12-15,DOHMH,Day Care,3,3,0,3,3,24.14,24.4
 2026-12-15,DOHMH,Food Establishment,44,0,0,0,0,,
-2026-12-15,DOHMH,Food Poisoning,26,10,0,10,10,39.1,48.61
+2026-12-15,DOHMH,Food Poisoning,26,11,0,10,10,39.65,49.12
 2026-12-15,DOHMH,Illegal Animal Kept as Pet,1,0,0,0,0,,
 2026-12-15,DOHMH,Indoor Air Quality,42,39,0,39,39,38.9,49.2
 2026-12-15,DOHMH,Mobile Food Vendor,6,0,0,0,0,,
 2026-12-15,DOHMH,Non-Residential Heat,2,0,0,0,0,,
 2026-12-15,DOHMH,Pet Sale,2,2,0,0,2,150.59,151.88
 2026-12-15,DOHMH,Poison Ivy,1,0,0,0,0,,
-2026-12-15,DOHMH,Rodent,84,26,0,17,26,58.98,80.5
+2026-12-15,DOHMH,Rodent,84,35,0,17,28,74.7,173.36
 2026-12-15,DOHMH,Smoking or Vaping,21,1,0,0,1,146.61,146.61
 2026-12-15,DOHMH,Tattooing,1,0,0,0,0,,
 2026-12-15,DOHMH,Tobacco or Non-Tobacco Sale,1,0,0,0,0,,
 2026-12-15,DOHMH,Unleashed Dog,5,0,0,0,0,,
-2026-12-15,DOHMH,Unsanitary Animal Pvt Property,11,2,0,1,2,73.02,87.31
+2026-12-15,DOHMH,Unsanitary Animal Pvt Property,11,3,0,1,2,90.88,158.67
 2026-12-15,DOHMH,Unsanitary Pigeon Condition,1,1,0,1,1,35.17,35.17
 2026-12-15,DOT,Bike Rack,1,1,1,1,1,0.36,0.36
 2026-12-15,DOT,Bridge Condition,1,0,0,0,0,,
 2026-12-15,DOT,Broken Parking Meter,20,20,20,20,20,3.03,15.67
 2026-12-15,DOT,Bus Stop Shelter Complaint,4,3,3,3,3,6.6,6.98
 2026-12-15,DOT,Bus Stop Shelter Placement,4,4,4,4,4,15.41,21.31
-2026-12-15,DOT,Curb Condition,25,0,0,0,0,,
+2026-12-15,DOT,Curb Condition,25,11,0,0,3,168.38,168.66
 2026-12-15,DOT,E-Scooter,3,3,2,3,3,22.13,42.36
 2026-12-15,DOT,Ferry Complaint,1,1,1,1,1,7.14,7.14
 2026-12-15,DOT,Ferry Inquiry,2,2,1,2,2,38.26,54.47
-2026-12-15,DOT,Highway Condition,15,8,4,4,8,80.35,144.24
+2026-12-15,DOT,Highway Condition,15,9,4,4,9,138.17,151.84
 2026-12-15,DOT,Outdoor Dining,2,1,0,1,1,40.6,40.6
-2026-12-15,DOT,Sidewalk Condition,89,42,7,30,42,43.15,142.95
-2026-12-15,DOT,Street Condition,269,227,157,205,227,21.84,71.66
-2026-12-15,DOT,Street Light Condition,155,7,5,6,7,11.02,87.6
-2026-12-15,DOT,Street Sign - Damaged,18,11,2,4,11,135.65,152.04
+2026-12-15,DOT,Sidewalk Condition,89,51,7,30,49,48.95,162.44
+2026-12-15,DOT,Street Condition,269,229,157,205,227,21.87,73.1
+2026-12-15,DOT,Street Light Condition,155,9,5,7,9,23.68,141.97
+2026-12-15,DOT,Street Sign - Damaged,18,14,2,4,12,141.55,169.35
 2026-12-15,DOT,Street Sign - Dangling,10,6,0,5,6,54.1,107.98
-2026-12-15,DOT,Street Sign - Missing,12,5,2,5,5,46.79,54.43
-2026-12-15,DOT,Traffic Signal Condition,338,338,290,332,338,2.07,31.21
+2026-12-15,DOT,Street Sign - Missing,12,6,2,5,5,46.89,117.45
+2026-12-15,DOT,Traffic Signal Condition,338,338,289,331,337,2.08,31.37
 2026-12-15,DPR,Animal in a Park,16,16,15,16,16,0.86,5.3
-2026-12-15,DPR,Damaged Tree,78,45,19,37,45,33.22,74.82
+2026-12-15,DPR,Damaged Tree,78,46,19,37,46,37.75,75.25
 2026-12-15,DPR,Dead/Dying Tree,21,9,2,9,9,41.08,50.38
 2026-12-15,DPR,Illegal Tree Damage,10,3,1,3,3,45.72,51.36
-2026-12-15,DPR,Maintenance or Facility,38,17,4,14,17,44.35,75.15
+2026-12-15,DPR,Maintenance or Facility,38,18,4,14,18,45.88,97.92
 2026-12-15,DPR,New Tree Request,3,0,0,0,0,,
-2026-12-15,DPR,Overgrown Tree/Branches,26,7,3,6,7,46.45,85.42
+2026-12-15,DPR,Overgrown Tree/Branches,26,8,3,6,8,47.63,142.98
 2026-12-15,DPR,Root/Sewer/Sidewalk Condition,21,0,0,0,0,,
 2026-12-15,DPR,Uprooted Stump,1,0,0,0,0,,
 2026-12-15,DPR,Violation of Park Rules,2,2,2,2,2,1.65,2.91
 2026-12-15,DPR,Wood Pile Remaining,3,2,0,2,2,46.46,50.14
 2026-12-15,DSNY,Abandoned Bike,5,4,0,3,4,31.7,110.96
-2026-12-15,DSNY,Abandoned Vehicle,94,93,28,87,93,36.54,66.67
+2026-12-15,DSNY,Abandoned Vehicle,94,94,28,87,94,36.89,67.36
 2026-12-15,DSNY,Commercial Disposal Complaint,9,7,6,7,7,0.37,21.67
 2026-12-15,DSNY,Dead Animal,19,19,5,19,19,27.76,51.68
-2026-12-15,DSNY,Dirty Condition,159,145,58,127,145,27.02,87.89
+2026-12-15,DSNY,Dirty Condition,159,146,58,127,145,27.29,88.3
 2026-12-15,DSNY,Dumpster Complaint,5,5,1,4,5,30.46,74.27
 2026-12-15,DSNY,Graffiti,24,5,4,5,5,15.64,29.94
 2026-12-15,DSNY,Highway Condition,4,3,0,0,3,91.94,96.23
-2026-12-15,DSNY,Illegal Dumping,109,103,27,84,103,30.04,78.7
+2026-12-15,DSNY,Illegal Dumping,109,105,27,84,104,30.58,85.71
 2026-12-15,DSNY,Illegal Posting,7,7,3,6,7,27.26,74.26
 2026-12-15,DSNY,Litter Basket Complaint,5,4,2,3,4,34.98,75.68
 2026-12-15,DSNY,Litter Basket Request,10,9,4,7,9,41.66,86.23
@@ -1918,21 +1918,21 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-15,DSNY,Obstruction,45,40,16,36,40,26.88,60.4
 2026-12-15,DSNY,Residential Disposal Complaint,29,26,6,21,26,31.84,95.04
 2026-12-15,DSNY,Sanitation Worker or Vehicle Complaint,7,7,1,7,7,43.98,50.08
-2026-12-15,DSNY,Street Sweeping Complaint,23,19,7,11,19,30.39,93.22
+2026-12-15,DSNY,Street Sweeping Complaint,23,21,7,11,20,66.78,141.48
 2026-12-15,DSNY,Vendor Enforcement,37,37,37,37,37,0.33,0.48
-2026-12-15,HPD,Appliance,113,19,2,8,19,90.01,116.57
-2026-12-15,HPD,Door/Window,223,42,6,16,42,92.19,125.99
-2026-12-15,HPD,Electric,139,47,2,17,47,81.18,122.17
+2026-12-15,HPD,Appliance,113,26,2,8,26,93.5,159.85
+2026-12-15,HPD,Door/Window,223,54,6,16,53,105.21,161.06
+2026-12-15,HPD,Electric,139,52,2,17,52,84.82,141.5
 2026-12-15,HPD,Elevator,6,2,0,0,2,100.47,105.57
-2026-12-15,HPD,Flooring/Stairs,105,22,3,14,22,65.25,138.6
-2026-12-15,HPD,General,184,18,0,6,18,92.19,135.37
-2026-12-15,HPD,Heat/Hot Water,709,705,17,604,705,52.99,76.18
+2026-12-15,HPD,Flooring/Stairs,105,31,3,14,31,110.69,160.78
+2026-12-15,HPD,General,184,25,0,6,25,109.88,162.29
+2026-12-15,HPD,Heat/Hot Water,709,706,17,604,706,53.14,76.66
 2026-12-15,HPD,Outside Building,6,1,0,1,1,40.65,40.65
-2026-12-15,HPD,Paint/Plaster,339,110,8,58,110,70.29,133.06
-2026-12-15,HPD,Plumbing,312,109,5,63,109,67.11,120.56
-2026-12-15,HPD,Safety,56,11,1,4,11,87.93,119.62
-2026-12-15,HPD,Unsanitary Condition,523,110,10,56,110,70.81,136.14
-2026-12-15,HPD,Water Leak,355,85,4,42,85,84.82,137.07
+2026-12-15,HPD,Paint/Plaster,339,128,8,58,127,90.18,158.52
+2026-12-15,HPD,Plumbing,312,115,5,63,113,67.56,135.81
+2026-12-15,HPD,Safety,56,14,1,4,13,103.01,158.68
+2026-12-15,HPD,Unsanitary Condition,523,121,10,56,121,89.32,142.88
+2026-12-15,HPD,Water Leak,355,94,4,42,94,90.43,142.31
 2026-12-15,NYPD,Abandoned Vehicle,193,193,193,193,193,2.61,8.48
 2026-12-15,NYPD,Animal-Abuse,30,30,29,30,30,1.9,7.73
 2026-12-15,NYPD,Bike/Roller/Skate,2,2,2,2,2,0.71,0.89
@@ -1959,3 +1959,129 @@ day,agency,complaint_type,n,closed,closed_1d,closed_3d,closed_7d,p50_hours,p90_h
 2026-12-15,TLC,Taxi Complaint,27,0,0,0,0,,
 2026-12-15,TLC,Taxi Licensee Complaint,1,1,1,1,1,23.61,23.61
 2026-12-15,TLC,Taxi Report,2,0,0,0,0,,
+2026-12-16,DCWP,Consumer Complaint,80,22,8,21,22,28.99,50.93
+2026-12-16,DEP,Air Quality,45,37,10,34,37,43.93,48.79
+2026-12-16,DEP,Green Infrastructure,4,0,0,0,0,,
+2026-12-16,DEP,Hazardous Material,7,1,1,1,1,2.0,2.0
+2026-12-16,DEP,Industrial Waste,2,2,2,2,2,4.88,6.66
+2026-12-16,DEP,Lead,62,57,3,57,57,46.01,51.2
+2026-12-16,DEP,Noise,269,243,124,203,243,23.64,120.33
+2026-12-16,DEP,Sewer Maintenance,103,80,64,73,80,3.9,60.44
+2026-12-16,DEP,Water Conservation,4,4,4,4,4,8.64,18.03
+2026-12-16,DEP,Water Maintenance,103,83,72,79,83,3.52,27.17
+2026-12-16,DEP,Water Quality,2,2,2,2,2,8.24,13.39
+2026-12-16,DHS,Encampment,157,157,157,157,157,3.26,8.09
+2026-12-16,DHS,Homeless Person Assistance,117,107,89,97,107,7.26,35.0
+2026-12-16,DOB,Boilers,5,5,4,4,5,0.0,72.43
+2026-12-16,DOB,Elevator,19,19,19,19,19,0.0,8.46
+2026-12-16,DOB,Emergency Response Team (ERT),1,1,1,1,1,0.0,0.0
+2026-12-16,DOB,General Construction/Plumbing,8,8,6,8,8,0.03,29.79
+2026-12-16,DOB,Special Projects Inspection Team (SPIT),1,1,1,1,1,0.0,0.0
+2026-12-16,DOHMH,Asbestos,2,2,0,2,2,49.39,50.6
+2026-12-16,DOHMH,Construction Lead Dust,3,0,0,0,0,,
+2026-12-16,DOHMH,Day Care,9,9,0,9,9,24.19,24.38
+2026-12-16,DOHMH,Drinking Water,1,0,0,0,0,,
+2026-12-16,DOHMH,Food Establishment,43,0,0,0,0,,
+2026-12-16,DOHMH,Food Poisoning,15,9,0,9,9,32.94,49.64
+2026-12-16,DOHMH,Illegal Animal Kept as Pet,2,0,0,0,0,,
+2026-12-16,DOHMH,Indoor Air Quality,23,21,0,21,21,42.71,51.53
+2026-12-16,DOHMH,Indoor Sewage,3,0,0,0,0,,
+2026-12-16,DOHMH,Mobile Food Vendor,3,0,0,0,0,,
+2026-12-16,DOHMH,Mold,1,1,0,1,1,46.31,46.31
+2026-12-16,DOHMH,Non-Residential Heat,6,0,0,0,0,,
+2026-12-16,DOHMH,Pet Sale,1,1,0,0,1,136.02,136.02
+2026-12-16,DOHMH,Rodent,87,26,0,16,26,51.37,154.84
+2026-12-16,DOHMH,Smoking or Vaping,25,0,0,0,0,,
+2026-12-16,DOHMH,Unleashed Dog,3,1,0,0,1,151.15,151.15
+2026-12-16,DOHMH,Unsanitary Animal Pvt Property,8,2,0,2,2,57.09,60.41
+2026-12-16,DOHMH,Unsanitary Pigeon Condition,4,2,0,2,2,57.8,60.1
+2026-12-16,DOT,Bench,1,1,1,1,1,19.6,19.6
+2026-12-16,DOT,Bridge Condition,2,0,0,0,0,,
+2026-12-16,DOT,Broken Parking Meter,11,11,6,11,11,3.13,39.72
+2026-12-16,DOT,Bus Stop Shelter Complaint,6,5,4,5,5,21.39,28.48
+2026-12-16,DOT,Curb Condition,22,5,0,0,5,146.01,147.29
+2026-12-16,DOT,E-Scooter,1,1,1,1,1,21.31,21.31
+2026-12-16,DOT,Ferry Complaint,2,2,0,2,2,56.92,57.09
+2026-12-16,DOT,Ferry Inquiry,3,3,1,3,3,41.71,42.11
+2026-12-16,DOT,Highway Condition,20,16,7,12,16,43.47,120.6
+2026-12-16,DOT,Highway Sign - Damaged,1,0,0,0,0,,
+2026-12-16,DOT,Leaning Bar,1,1,0,1,1,45.54,45.54
+2026-12-16,DOT,Outdoor Dining,6,1,0,0,1,117.18,117.18
+2026-12-16,DOT,Public Toilet,1,1,1,1,1,8.65,8.65
+2026-12-16,DOT,Sidewalk Condition,81,50,7,14,50,116.7,145.01
+2026-12-16,DOT,Street Condition,265,226,162,205,226,21.33,54.38
+2026-12-16,DOT,Street Light Condition,259,33,13,28,33,43.73,92.35
+2026-12-16,DOT,Street Sign - Damaged,19,13,2,8,13,52.6,125.82
+2026-12-16,DOT,Street Sign - Dangling,35,15,1,2,15,121.0,139.23
+2026-12-16,DOT,Street Sign - Missing,12,5,3,3,5,22.54,149.95
+2026-12-16,DOT,Traffic Signal Condition,179,179,162,174,179,1.62,22.47
+2026-12-16,DPR,Animal in a Park,12,12,12,12,12,1.13,3.28
+2026-12-16,DPR,Damaged Tree,101,60,34,54,60,22.32,60.32
+2026-12-16,DPR,Dead/Dying Tree,21,9,4,5,9,48.95,124.22
+2026-12-16,DPR,Illegal Tree Damage,14,7,5,6,7,16.5,80.7
+2026-12-16,DPR,Maintenance or Facility,44,13,5,10,13,32.39,116.76
+2026-12-16,DPR,New Tree Request,6,0,0,0,0,,
+2026-12-16,DPR,Overgrown Tree/Branches,33,5,2,4,5,25.34,80.28
+2026-12-16,DPR,Root/Sewer/Sidewalk Condition,22,0,0,0,0,,
+2026-12-16,DPR,Violation of Park Rules,6,6,6,6,6,0.42,1.31
+2026-12-16,DPR,Wood Pile Remaining,3,2,2,2,2,19.55,20.6
+2026-12-16,DSNY,Abandoned Bike,7,6,0,2,6,74.48,95.19
+2026-12-16,DSNY,Abandoned Vehicle,68,68,22,59,68,36.81,75.28
+2026-12-16,DSNY,Commercial Disposal Complaint,4,3,2,3,3,0.58,35.96
+2026-12-16,DSNY,Dead Animal,17,17,5,15,17,43.5,71.0
+2026-12-16,DSNY,Dirty Condition,131,127,47,113,127,28.93,72.31
+2026-12-16,DSNY,Dumpster Complaint,4,4,1,4,4,47.14,69.89
+2026-12-16,DSNY,Graffiti,86,23,23,23,23,16.45,16.57
+2026-12-16,DSNY,Highway Condition,2,1,0,0,1,75.05,75.05
+2026-12-16,DSNY,Illegal Dumping,93,89,20,71,89,43.64,77.39
+2026-12-16,DSNY,Illegal Posting,7,0,0,0,0,,
+2026-12-16,DSNY,Litter Basket Complaint,4,4,1,3,4,68.17,71.95
+2026-12-16,DSNY,Litter Basket Request,8,8,1,7,8,46.21,71.85
+2026-12-16,DSNY,Lot Condition,4,0,0,0,0,,
+2026-12-16,DSNY,Missed Collection,152,147,32,121,147,46.18,75.47
+2026-12-16,DSNY,Obstruction,35,33,13,31,33,35.3,67.08
+2026-12-16,DSNY,Residential Disposal Complaint,33,32,13,30,32,30.01,71.5
+2026-12-16,DSNY,Sanitation Worker or Vehicle Complaint,5,4,1,1,4,129.75,143.07
+2026-12-16,DSNY,Street Sweeping Complaint,9,8,0,7,8,50.33,81.34
+2026-12-16,DSNY,Vendor Enforcement,50,50,50,50,50,0.37,0.56
+2026-12-16,EDC,Noise - Helicopter,10,0,0,0,0,,
+2026-12-16,HPD,Appliance,104,20,0,8,20,96.28,136.78
+2026-12-16,HPD,Door/Window,233,73,1,22,73,92.52,134.0
+2026-12-16,HPD,Electric,148,62,5,35,62,66.35,133.34
+2026-12-16,HPD,Elevator,8,2,0,1,2,79.49,86.24
+2026-12-16,HPD,Flooring/Stairs,132,41,3,21,41,67.06,133.69
+2026-12-16,HPD,General,171,31,1,17,31,71.07,115.54
+2026-12-16,HPD,Heat/Hot Water,2259,2246,204,1655,2246,59.08,87.88
+2026-12-16,HPD,Outside Building,10,4,0,1,4,108.77,132.33
+2026-12-16,HPD,Paint/Plaster,318,110,11,58,110,64.47,129.6
+2026-12-16,HPD,Plumbing,298,102,8,63,102,60.09,133.84
+2026-12-16,HPD,Safety,59,18,0,3,18,100.71,136.41
+2026-12-16,HPD,Unsanitary Condition,552,126,7,65,126,71.13,129.76
+2026-12-16,HPD,Water Leak,209,52,2,18,52,91.23,136.36
+2026-12-16,NYPD,Abandoned Vehicle,271,271,271,271,271,1.93,9.76
+2026-12-16,NYPD,Animal-Abuse,31,31,31,31,31,2.21,7.52
+2026-12-16,NYPD,Bike/Roller/Skate,2,2,2,2,2,4.18,7.22
+2026-12-16,NYPD,Blocked Driveway,523,523,523,523,523,1.43,5.46
+2026-12-16,NYPD,Disorderly Youth,1,1,1,1,1,0.48,0.48
+2026-12-16,NYPD,Drinking,7,7,7,7,7,0.92,2.06
+2026-12-16,NYPD,Drug Activity,13,13,13,13,13,1.12,3.99
+2026-12-16,NYPD,Illegal Parking,2106,2106,2098,2106,2106,1.36,5.42
+2026-12-16,NYPD,Noise - Commercial,98,98,98,98,98,0.88,3.09
+2026-12-16,NYPD,Noise - House of Worship,1,1,1,1,1,0.77,0.77
+2026-12-16,NYPD,Noise - Park,2,2,2,2,2,6.39,10.72
+2026-12-16,NYPD,Noise - Residential,800,800,798,800,800,1.32,6.31
+2026-12-16,NYPD,Noise - Street/Sidewalk,134,134,134,134,134,1.09,5.18
+2026-12-16,NYPD,Noise - Vehicle,78,78,78,78,78,1.1,5.97
+2026-12-16,NYPD,Non-Emergency Police Matter,65,65,65,65,65,1.75,5.56
+2026-12-16,NYPD,Panhandling,22,22,22,22,22,1.38,5.24
+2026-12-16,NYPD,Traffic,80,80,80,80,80,1.32,4.69
+2026-12-16,NYPD,Urinating in Public,3,3,3,3,3,1.25,1.25
+2026-12-16,OOS,Cannabis Retailer,11,0,0,0,0,,
+2026-12-16,OTI,LinkNYC,2,2,0,1,2,76.26,115.46
+2026-12-16,TLC,For Hire Vehicle Complaint,75,0,0,0,0,,
+2026-12-16,TLC,For Hire Vehicle Report,4,0,0,0,0,,
+2026-12-16,TLC,Green Taxi Complaint,1,0,0,0,0,,
+2026-12-16,TLC,Lost Property,22,22,5,7,22,111.72,128.1
+2026-12-16,TLC,Taxi Complaint,24,0,0,0,0,,
+2026-12-16,TLC,Taxi Compliment,1,0,0,0,0,,
+2026-12-16,TLC,Taxi Report,2,0,0,0,0,,
